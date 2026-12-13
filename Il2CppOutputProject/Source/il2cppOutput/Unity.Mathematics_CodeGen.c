@@ -446,14 +446,14 @@ static const int32_t s_InvokerIndices[111] =
 };
 static TypeDefinitionIndex s_staticConstructorsToRunAtStartup[9] = 
 {
-	6340,
-	6342,
-	6344,
+	6341,
+	6343,
 	6345,
-	6347,
-	6349,
-	6351,
-	6353,
+	6346,
+	6348,
+	6350,
+	6352,
+	6354,
 	0,
 };
 IL2CPP_EXTERN_C const Il2CppCodeGenModule g_Unity_Mathematics_CodeGenModule;

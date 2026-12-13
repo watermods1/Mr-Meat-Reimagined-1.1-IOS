@@ -244,7 +244,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Object__ctor_mE837C6B9FA8C6D5D109F4B2EC8
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 40289
+// Method Definition Index: 40306
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_SetUnityPurchasingCallback_m57DF54DDD0708A598BCBBA24C46C8C457B066453 (iOSStoreBindings_tDF8D01AC1958444FB0CDCA0B439A844D5DE3FFAA* __this, UnityPurchasingCallback_tFC58410D7A50DD05CC7430C76C7E0277A213757D* ___0_AsyncCallback, const RuntimeMethod* method) 
 {
 	{
@@ -253,7 +253,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_SetUnityPurchasingCallb
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&iOSStoreBindings_SetUnityPurchasingCallback_m57DF54DDD0708A598BCBBA24C46C8C457B066453_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 40290
+// Method Definition Index: 40307
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_RestoreTransactions_m9592AABF2B7E18298C7288CFFE7F496368F0D8B6 (iOSStoreBindings_tDF8D01AC1958444FB0CDCA0B439A844D5DE3FFAA* __this, const RuntimeMethod* method) 
 {
 	{
@@ -262,7 +262,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_RestoreTransactions_m95
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&iOSStoreBindings_RestoreTransactions_m9592AABF2B7E18298C7288CFFE7F496368F0D8B6_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 40291
+// Method Definition Index: 40308
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_AddTransactionObserver_m2CFDF0F0F2691B5E6D28B4979073866E0625605B (iOSStoreBindings_tDF8D01AC1958444FB0CDCA0B439A844D5DE3FFAA* __this, const RuntimeMethod* method) 
 {
 	{
@@ -271,7 +271,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_AddTransactionObserver_
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&iOSStoreBindings_AddTransactionObserver_m2CFDF0F0F2691B5E6D28B4979073866E0625605B_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 40292
+// Method Definition Index: 40309
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_RetrieveProducts_m50867667A16ED72DAA72FD8BFFAB63213F1B594E (iOSStoreBindings_tDF8D01AC1958444FB0CDCA0B439A844D5DE3FFAA* __this, String_t* ___0_json, const RuntimeMethod* method) 
 {
 	{
@@ -280,7 +280,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_RetrieveProducts_m50867
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&iOSStoreBindings_RetrieveProducts_m50867667A16ED72DAA72FD8BFFAB63213F1B594E_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 40293
+// Method Definition Index: 40310
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_Purchase_mCBC5A2C21E0AFF67D6D8F0441D52F71D08EDDD24 (iOSStoreBindings_tDF8D01AC1958444FB0CDCA0B439A844D5DE3FFAA* __this, String_t* ___0_productJSON, String_t* ___1_developerPayload, const RuntimeMethod* method) 
 {
 	{
@@ -289,7 +289,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_Purchase_mCBC5A2C21E0AF
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&iOSStoreBindings_Purchase_mCBC5A2C21E0AFF67D6D8F0441D52F71D08EDDD24_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 40294
+// Method Definition Index: 40311
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_FinishTransaction_m94E928AE4945A5530189CC53960117809F4557D5 (iOSStoreBindings_tDF8D01AC1958444FB0CDCA0B439A844D5DE3FFAA* __this, String_t* ___0_productJSON, String_t* ___1_transactionID, const RuntimeMethod* method) 
 {
 	{
@@ -298,7 +298,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_FinishTransaction_m94E9
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&iOSStoreBindings_FinishTransaction_m94E928AE4945A5530189CC53960117809F4557D5_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 40295
+// Method Definition Index: 40312
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* iOSStoreBindings_get_appReceipt_mE7F12BE3E872BEBB4193A9E4ABEC6420D0548D53 (iOSStoreBindings_tDF8D01AC1958444FB0CDCA0B439A844D5DE3FFAA* __this, const RuntimeMethod* method) 
 {
 	{
@@ -307,7 +307,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* iOSStoreBindings_get_appReceipt_mE7
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&iOSStoreBindings_get_appReceipt_mE7F12BE3E872BEBB4193A9E4ABEC6420D0548D53_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 40296
+// Method Definition Index: 40313
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_InterceptPromotionalPurchases_m15BCB485AF4FDB7186859CF76671EF7829F813C4 (iOSStoreBindings_tDF8D01AC1958444FB0CDCA0B439A844D5DE3FFAA* __this, const RuntimeMethod* method) 
 {
 	{
@@ -316,7 +316,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_InterceptPromotionalPur
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&iOSStoreBindings_InterceptPromotionalPurchases_m15BCB485AF4FDB7186859CF76671EF7829F813C4_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 40297
+// Method Definition Index: 40314
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings__ctor_m26D067E978BB53B0868E869244C403F80E15324E (iOSStoreBindings_tDF8D01AC1958444FB0CDCA0B439A844D5DE3FFAA* __this, const RuntimeMethod* method) 
 {
 	{
@@ -332,7 +332,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings__ctor_m26D067E978BB53B0
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 40298
+// Method Definition Index: 40315
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OSXStoreBindings_SetUnityPurchasingCallback_mC4A9917AB2F7D8B0D19B769B04E9580B6512FF14 (OSXStoreBindings_tE392D1DAACF813052A3BC54957F3932F9BEB0389* __this, UnityPurchasingCallback_tFC58410D7A50DD05CC7430C76C7E0277A213757D* ___0_AsyncCallback, const RuntimeMethod* method) 
 {
 	{
@@ -341,7 +341,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OSXStoreBindings_SetUnityPurchasingCallb
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&OSXStoreBindings_SetUnityPurchasingCallback_mC4A9917AB2F7D8B0D19B769B04E9580B6512FF14_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 40299
+// Method Definition Index: 40316
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OSXStoreBindings_RestoreTransactions_mD4B7D1E2725A5F60F76743C26011991BE5F5DE52 (OSXStoreBindings_tE392D1DAACF813052A3BC54957F3932F9BEB0389* __this, const RuntimeMethod* method) 
 {
 	{
@@ -350,7 +350,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OSXStoreBindings_RestoreTransactions_mD4
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&OSXStoreBindings_RestoreTransactions_mD4B7D1E2725A5F60F76743C26011991BE5F5DE52_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 40300
+// Method Definition Index: 40317
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OSXStoreBindings_AddTransactionObserver_m8A402A9D588C05131997330E6094ACEAB4126B92 (OSXStoreBindings_tE392D1DAACF813052A3BC54957F3932F9BEB0389* __this, const RuntimeMethod* method) 
 {
 	{
@@ -359,7 +359,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OSXStoreBindings_AddTransactionObserver_
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&OSXStoreBindings_AddTransactionObserver_m8A402A9D588C05131997330E6094ACEAB4126B92_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 40301
+// Method Definition Index: 40318
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OSXStoreBindings_RetrieveProducts_m72448C8AC79D468D9E30B181C1D6CCBB44234745 (OSXStoreBindings_tE392D1DAACF813052A3BC54957F3932F9BEB0389* __this, String_t* ___0_json, const RuntimeMethod* method) 
 {
 	{
@@ -368,7 +368,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OSXStoreBindings_RetrieveProducts_m72448
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&OSXStoreBindings_RetrieveProducts_m72448C8AC79D468D9E30B181C1D6CCBB44234745_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 40302
+// Method Definition Index: 40319
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OSXStoreBindings_Purchase_mF0A9FEBB05E5E1A197A92CFD3B3A3EDE3E1743B8 (OSXStoreBindings_tE392D1DAACF813052A3BC54957F3932F9BEB0389* __this, String_t* ___0_productJSON, String_t* ___1_developerPayload, const RuntimeMethod* method) 
 {
 	{
@@ -377,7 +377,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OSXStoreBindings_Purchase_mF0A9FEBB05E5E
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&OSXStoreBindings_Purchase_mF0A9FEBB05E5E1A197A92CFD3B3A3EDE3E1743B8_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 40303
+// Method Definition Index: 40320
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OSXStoreBindings_FinishTransaction_m673BB3D273F4BC82E013BB532286370BD1FCA335 (OSXStoreBindings_tE392D1DAACF813052A3BC54957F3932F9BEB0389* __this, String_t* ___0_productJSON, String_t* ___1_transactionID, const RuntimeMethod* method) 
 {
 	{
@@ -386,7 +386,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OSXStoreBindings_FinishTransaction_m673B
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&OSXStoreBindings_FinishTransaction_m673BB3D273F4BC82E013BB532286370BD1FCA335_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 40304
+// Method Definition Index: 40321
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* OSXStoreBindings_get_appReceipt_mE5D943D8CA65F26CB455790C9C4E1A80FFD8351C (OSXStoreBindings_tE392D1DAACF813052A3BC54957F3932F9BEB0389* __this, const RuntimeMethod* method) 
 {
 	{
@@ -395,7 +395,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* OSXStoreBindings_get_appReceipt_mE5
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&OSXStoreBindings_get_appReceipt_mE5D943D8CA65F26CB455790C9C4E1A80FFD8351C_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 40305
+// Method Definition Index: 40322
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OSXStoreBindings_InterceptPromotionalPurchases_m8E0B47856EDD0EC273DE13DD62EBC48A27C9B4BF (OSXStoreBindings_tE392D1DAACF813052A3BC54957F3932F9BEB0389* __this, const RuntimeMethod* method) 
 {
 	{
@@ -404,7 +404,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OSXStoreBindings_InterceptPromotionalPur
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&OSXStoreBindings_InterceptPromotionalPurchases_m8E0B47856EDD0EC273DE13DD62EBC48A27C9B4BF_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 40306
+// Method Definition Index: 40323
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OSXStoreBindings__ctor_m62C3AA5C49EFE7E303AEEF295006C77332274AA7 (OSXStoreBindings_tE392D1DAACF813052A3BC54957F3932F9BEB0389* __this, const RuntimeMethod* method) 
 {
 	{

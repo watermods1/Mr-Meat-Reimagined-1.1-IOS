@@ -322,7 +322,7 @@ IL2CPP_EXTERN_C  void DelegatePInvokeWrapper_UnityNativePurchasingCallback_tDBA1
 	____3_transactionId_marshaled = NULL;
 
 }
-// Method Definition Index: 40307
+// Method Definition Index: 40324
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnityNativePurchasingCallback__ctor_mA407DF6ABF55E11DF7E630564EE0161E6B933FBE (UnityNativePurchasingCallback_tDBA155C24AF591D913B10D54C58238B70C5DCD15* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
 {
 	__this->___method_ptr = (intptr_t)il2cpp_codegen_get_method_pointer((RuntimeMethod*)___1_method);
@@ -359,7 +359,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnityNativePurchasingCallback__ctor_mA40
 	}
 	__this->___extra_arg = (intptr_t)&UnityNativePurchasingCallback_Invoke_m186D556B9E4F33849A19AC93DC4D46597FDCA016_Multicast;
 }
-// Method Definition Index: 40308
+// Method Definition Index: 40325
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnityNativePurchasingCallback_Invoke_m186D556B9E4F33849A19AC93DC4D46597FDCA016 (UnityNativePurchasingCallback_tDBA155C24AF591D913B10D54C58238B70C5DCD15* __this, String_t* ___0_subject, String_t* ___1_payload, String_t* ___2_receipt, String_t* ___3_transactionId, const RuntimeMethod* method) 
 {
 	typedef void (*FunctionPointerType) (RuntimeObject*, String_t*, String_t*, String_t*, String_t*, const RuntimeMethod*);
@@ -373,7 +373,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnityNativePurchasingCallback_Invoke_m18
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 40311
+// Method Definition Index: 40328
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TizenStoreBindings_SetGroupId_mD0602C94F4A1F9EFF7FFFCF989FEC784D8687AA3 (TizenStoreBindings_t859450012D61ECD575AB7BD3477E40D8CF1C14F4* __this, String_t* ___0_group, const RuntimeMethod* method) 
 {
 	{
@@ -382,7 +382,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TizenStoreBindings_SetGroupId_mD0602C94F
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&TizenStoreBindings_SetGroupId_mD0602C94F4A1F9EFF7FFFCF989FEC784D8687AA3_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 40312
+// Method Definition Index: 40329
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TizenStoreBindings_SetUnityPurchasingCallback_m01CD37A6FECD01E9CB39CE1A9CC54D7072E77D62 (TizenStoreBindings_t859450012D61ECD575AB7BD3477E40D8CF1C14F4* __this, UnityNativePurchasingCallback_tDBA155C24AF591D913B10D54C58238B70C5DCD15* ___0_AsyncCallback, const RuntimeMethod* method) 
 {
 	{
@@ -391,7 +391,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TizenStoreBindings_SetUnityPurchasingCal
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&TizenStoreBindings_SetUnityPurchasingCallback_m01CD37A6FECD01E9CB39CE1A9CC54D7072E77D62_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 40313
+// Method Definition Index: 40330
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TizenStoreBindings_RetrieveProducts_m9272E3D64D4312C00138B9AB0A2EA0939B21BE36 (TizenStoreBindings_t859450012D61ECD575AB7BD3477E40D8CF1C14F4* __this, String_t* ___0_json, const RuntimeMethod* method) 
 {
 	{
@@ -400,7 +400,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TizenStoreBindings_RetrieveProducts_m927
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&TizenStoreBindings_RetrieveProducts_m9272E3D64D4312C00138B9AB0A2EA0939B21BE36_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 40314
+// Method Definition Index: 40331
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TizenStoreBindings_Purchase_m9EB578A4B911554518F9AE73CB24E225566FE409 (TizenStoreBindings_t859450012D61ECD575AB7BD3477E40D8CF1C14F4* __this, String_t* ___0_productJSON, String_t* ___1_developerPayload, const RuntimeMethod* method) 
 {
 	{
@@ -409,7 +409,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TizenStoreBindings_Purchase_m9EB578A4B91
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&TizenStoreBindings_Purchase_m9EB578A4B911554518F9AE73CB24E225566FE409_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 40315
+// Method Definition Index: 40332
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TizenStoreBindings_FinishTransaction_m60D039C34FF475717F552AEC2C89D7F6C012A6F5 (TizenStoreBindings_t859450012D61ECD575AB7BD3477E40D8CF1C14F4* __this, String_t* ___0_productJSON, String_t* ___1_transactionId, const RuntimeMethod* method) 
 {
 	{
@@ -418,7 +418,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TizenStoreBindings_FinishTransaction_m60
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&TizenStoreBindings_FinishTransaction_m60D039C34FF475717F552AEC2C89D7F6C012A6F5_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 40316
+// Method Definition Index: 40333
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TizenStoreBindings__ctor_m7C10DCE0DF57C206C7538594F718B05DCD6D40CB (TizenStoreBindings_t859450012D61ECD575AB7BD3477E40D8CF1C14F4* __this, const RuntimeMethod* method) 
 {
 	{

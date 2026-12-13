@@ -238,7 +238,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Object__ctor_mE837C6B9FA8C6D5D109F4B2EC8
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 40320
+// Method Definition Index: 40337
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool FacebookStoreBindings_Check_m93559A6FA30F312D4FCDD9709874DC5022A3FDFC (FacebookStoreBindings_t34BAEF8EA8F958AA6A16BBD90D9EAA276D8C8403* __this, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
@@ -253,7 +253,7 @@ IL_0005:
 		return L_0;
 	}
 }
-// Method Definition Index: 40321
+// Method Definition Index: 40338
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FacebookStoreBindings_Init_m8F5C0F21D415FE58DCA9B560E9F12E69B5BC7F86 (FacebookStoreBindings_t34BAEF8EA8F958AA6A16BBD90D9EAA276D8C8403* __this, const RuntimeMethod* method) 
 {
 	{
@@ -262,7 +262,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FacebookStoreBindings_Init_m8F5C0F21D415
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&FacebookStoreBindings_Init_m8F5C0F21D415FE58DCA9B560E9F12E69B5BC7F86_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 40322
+// Method Definition Index: 40339
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FacebookStoreBindings_SetUnityPurchasingCallback_mED771381DAC1AF5C72D96EC1C4FA9DA639190659 (FacebookStoreBindings_t34BAEF8EA8F958AA6A16BBD90D9EAA276D8C8403* __this, UnityPurchasingCallback_tFC58410D7A50DD05CC7430C76C7E0277A213757D* ___0_AsyncCallback, const RuntimeMethod* method) 
 {
 	{
@@ -271,7 +271,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FacebookStoreBindings_SetUnityPurchasing
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&FacebookStoreBindings_SetUnityPurchasingCallback_mED771381DAC1AF5C72D96EC1C4FA9DA639190659_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 40323
+// Method Definition Index: 40340
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FacebookStoreBindings_RetrieveProducts_mCEA290B5A6993CCBF68C3E47CB78CF86337B480B (FacebookStoreBindings_t34BAEF8EA8F958AA6A16BBD90D9EAA276D8C8403* __this, String_t* ___0_json, const RuntimeMethod* method) 
 {
 	{
@@ -280,7 +280,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FacebookStoreBindings_RetrieveProducts_m
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&FacebookStoreBindings_RetrieveProducts_mCEA290B5A6993CCBF68C3E47CB78CF86337B480B_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 40324
+// Method Definition Index: 40341
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FacebookStoreBindings_Purchase_m30B1ECC447442EFDCC77A6F58394DD9154CF63AE (FacebookStoreBindings_t34BAEF8EA8F958AA6A16BBD90D9EAA276D8C8403* __this, String_t* ___0_productJSON, String_t* ___1_developerPayload, const RuntimeMethod* method) 
 {
 	{
@@ -289,7 +289,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FacebookStoreBindings_Purchase_m30B1ECC4
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&FacebookStoreBindings_Purchase_m30B1ECC447442EFDCC77A6F58394DD9154CF63AE_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 40325
+// Method Definition Index: 40342
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FacebookStoreBindings_FinishTransaction_mD61BB67DFDD923B098EE77E0E231A490F6DB8295 (FacebookStoreBindings_t34BAEF8EA8F958AA6A16BBD90D9EAA276D8C8403* __this, String_t* ___0_productJSON, String_t* ___1_transactionID, const RuntimeMethod* method) 
 {
 	{
@@ -298,7 +298,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FacebookStoreBindings_FinishTransaction_
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&FacebookStoreBindings_FinishTransaction_mD61BB67DFDD923B098EE77E0E231A490F6DB8295_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 40326
+// Method Definition Index: 40343
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FacebookStoreBindings__ctor_m61D8206BF97837AA25797B5C667B2D1F776EE187 (FacebookStoreBindings_t34BAEF8EA8F958AA6A16BBD90D9EAA276D8C8403* __this, const RuntimeMethod* method) 
 {
 	{
