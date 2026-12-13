@@ -259,7 +259,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void WinProductDescription_set_co
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 40233
+// Method Definition Index: 40238
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Factory_Create_m5811130D2E8C8850CD96C00EEF68E9463399840D (bool ___0_mocked, const RuntimeMethod* method) 
 {
 	{
@@ -276,7 +276,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Factory_Create_m5811130D2E8C88
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 40239
+// Method Definition Index: 40244
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WinProductDescription_set_platformSpecificID_mE497C87DD06A3DDF6F6C449B85CA249871C31187 (WinProductDescription_t463E3758D3B38D7ED2E99A4DFBA08EFFAEB7E9C0* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -286,7 +286,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WinProductDescription_set_platformSpecif
 		return;
 	}
 }
-// Method Definition Index: 40240
+// Method Definition Index: 40245
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WinProductDescription_set_price_mD961C93F69EB5EAD70AE91EA423AE2F40B9FE375 (WinProductDescription_t463E3758D3B38D7ED2E99A4DFBA08EFFAEB7E9C0* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -296,7 +296,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WinProductDescription_set_price_mD961C93
 		return;
 	}
 }
-// Method Definition Index: 40241
+// Method Definition Index: 40246
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WinProductDescription_set_title_m1BED52EE9E3D051AE2B87BF092611DBE08E0C8B9 (WinProductDescription_t463E3758D3B38D7ED2E99A4DFBA08EFFAEB7E9C0* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -306,7 +306,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WinProductDescription_set_title_m1BED52E
 		return;
 	}
 }
-// Method Definition Index: 40242
+// Method Definition Index: 40247
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WinProductDescription_set_description_mCD8AACE162A0E66B407FADC3F6263C3389BC4144 (WinProductDescription_t463E3758D3B38D7ED2E99A4DFBA08EFFAEB7E9C0* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -316,7 +316,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WinProductDescription_set_description_mC
 		return;
 	}
 }
-// Method Definition Index: 40243
+// Method Definition Index: 40248
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WinProductDescription_set_ISOCurrencyCode_mA3C1425A7794805A5367C86B50F717DFD48CD5D0 (WinProductDescription_t463E3758D3B38D7ED2E99A4DFBA08EFFAEB7E9C0* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -326,7 +326,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WinProductDescription_set_ISOCurrencyCod
 		return;
 	}
 }
-// Method Definition Index: 40244
+// Method Definition Index: 40249
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WinProductDescription_set_priceDecimal_m20DFCA5462428FA14E12A457B379FA98483A4C07 (WinProductDescription_t463E3758D3B38D7ED2E99A4DFBA08EFFAEB7E9C0* __this, Decimal_tDA6C877282B2D789CF97C0949661CC11D643969F ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -335,7 +335,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WinProductDescription_set_priceDecimal_m
 		return;
 	}
 }
-// Method Definition Index: 40245
+// Method Definition Index: 40250
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WinProductDescription_set_receipt_m934A4B5C1D4640264D4DC7BC967F5799D2D47BEA (WinProductDescription_t463E3758D3B38D7ED2E99A4DFBA08EFFAEB7E9C0* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -345,7 +345,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WinProductDescription_set_receipt_m934A4
 		return;
 	}
 }
-// Method Definition Index: 40246
+// Method Definition Index: 40251
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WinProductDescription_set_transactionID_m41C117FA0752726637A6CDE1F478D132A37194E2 (WinProductDescription_t463E3758D3B38D7ED2E99A4DFBA08EFFAEB7E9C0* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -355,7 +355,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WinProductDescription_set_transactionID_
 		return;
 	}
 }
-// Method Definition Index: 40247
+// Method Definition Index: 40252
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WinProductDescription_set_consumable_m6FCA6A52C7B3FEA5706FE31809AB2681126B3732 (WinProductDescription_t463E3758D3B38D7ED2E99A4DFBA08EFFAEB7E9C0* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -364,7 +364,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WinProductDescription_set_consumable_m6F
 		return;
 	}
 }
-// Method Definition Index: 40248
+// Method Definition Index: 40253
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WinProductDescription__ctor_m6931C97F7CDB1DDE58249827449221520CFE5FB4 (WinProductDescription_t463E3758D3B38D7ED2E99A4DFBA08EFFAEB7E9C0* __this, String_t* ___0_id, String_t* ___1_price, String_t* ___2_title, String_t* ___3_description, String_t* ___4_isoCode, Decimal_tDA6C877282B2D789CF97C0949661CC11D643969F ___5_priceD, String_t* ___6_receipt, String_t* ___7_transactionId, bool ___8_consumable, const RuntimeMethod* method) 
 {
 	{
@@ -393,7 +393,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WinProductDescription__ctor_m6931C97F7CD
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
-// Method Definition Index: 40239
+// Method Definition Index: 40244
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void WinProductDescription_set_platformSpecificID_mE497C87DD06A3DDF6F6C449B85CA249871C31187_inline (WinProductDescription_t463E3758D3B38D7ED2E99A4DFBA08EFFAEB7E9C0* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -403,7 +403,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void WinProductDescription_set_pl
 		return;
 	}
 }
-// Method Definition Index: 40240
+// Method Definition Index: 40245
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void WinProductDescription_set_price_mD961C93F69EB5EAD70AE91EA423AE2F40B9FE375_inline (WinProductDescription_t463E3758D3B38D7ED2E99A4DFBA08EFFAEB7E9C0* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -413,7 +413,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void WinProductDescription_set_pr
 		return;
 	}
 }
-// Method Definition Index: 40241
+// Method Definition Index: 40246
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void WinProductDescription_set_title_m1BED52EE9E3D051AE2B87BF092611DBE08E0C8B9_inline (WinProductDescription_t463E3758D3B38D7ED2E99A4DFBA08EFFAEB7E9C0* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -423,7 +423,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void WinProductDescription_set_ti
 		return;
 	}
 }
-// Method Definition Index: 40242
+// Method Definition Index: 40247
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void WinProductDescription_set_description_mCD8AACE162A0E66B407FADC3F6263C3389BC4144_inline (WinProductDescription_t463E3758D3B38D7ED2E99A4DFBA08EFFAEB7E9C0* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -433,7 +433,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void WinProductDescription_set_de
 		return;
 	}
 }
-// Method Definition Index: 40243
+// Method Definition Index: 40248
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void WinProductDescription_set_ISOCurrencyCode_mA3C1425A7794805A5367C86B50F717DFD48CD5D0_inline (WinProductDescription_t463E3758D3B38D7ED2E99A4DFBA08EFFAEB7E9C0* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -443,7 +443,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void WinProductDescription_set_IS
 		return;
 	}
 }
-// Method Definition Index: 40244
+// Method Definition Index: 40249
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void WinProductDescription_set_priceDecimal_m20DFCA5462428FA14E12A457B379FA98483A4C07_inline (WinProductDescription_t463E3758D3B38D7ED2E99A4DFBA08EFFAEB7E9C0* __this, Decimal_tDA6C877282B2D789CF97C0949661CC11D643969F ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -452,7 +452,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void WinProductDescription_set_pr
 		return;
 	}
 }
-// Method Definition Index: 40245
+// Method Definition Index: 40250
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void WinProductDescription_set_receipt_m934A4B5C1D4640264D4DC7BC967F5799D2D47BEA_inline (WinProductDescription_t463E3758D3B38D7ED2E99A4DFBA08EFFAEB7E9C0* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -462,7 +462,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void WinProductDescription_set_re
 		return;
 	}
 }
-// Method Definition Index: 40246
+// Method Definition Index: 40251
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void WinProductDescription_set_transactionID_m41C117FA0752726637A6CDE1F478D132A37194E2_inline (WinProductDescription_t463E3758D3B38D7ED2E99A4DFBA08EFFAEB7E9C0* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -472,7 +472,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void WinProductDescription_set_tr
 		return;
 	}
 }
-// Method Definition Index: 40247
+// Method Definition Index: 40252
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void WinProductDescription_set_consumable_m6FCA6A52C7B3FEA5706FE31809AB2681126B3732_inline (WinProductDescription_t463E3758D3B38D7ED2E99A4DFBA08EFFAEB7E9C0* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{

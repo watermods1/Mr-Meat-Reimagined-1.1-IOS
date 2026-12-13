@@ -503,7 +503,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScriptableObject__ctor_mD037FDB0B487295E
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 29710
+// Method Definition Index: 29715
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SpatializerHelper_get_IsSupportedSpatializer_mDFFB7E83183E1BB3C62E58CFA6257951C33A2052 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -555,7 +555,7 @@ IL_0024:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 29711
+// Method Definition Index: 29716
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SpatializerHelper_get_IsOculusAudioSpatializer_m274A90FD2DCDCA6CC83E28A84473B99962B3A2F6 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -573,7 +573,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SpatializerHelper_get_IsOculusAudioSpati
 		return L_1;
 	}
 }
-// Method Definition Index: 29712
+// Method Definition Index: 29717
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SpatializerHelper_get_IsResonanceAudioSpatializer_mD1C8AD9A84CEF3700DA5AD1C9B3E23275F0970B1 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -591,7 +591,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SpatializerHelper_get_IsResonanceAudioSp
 		return L_1;
 	}
 }
-// Method Definition Index: 29713
+// Method Definition Index: 29718
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* SpatializerHelper_get_SelectedSpatializer_mB52A6D2150B333FC3DD6599DAE874105AEC6A0EC (const RuntimeMethod* method) 
 {
 	{
@@ -601,7 +601,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* SpatializerHelper_get_SelectedSpati
 		return L_0;
 	}
 }
-// Method Definition Index: 29714
+// Method Definition Index: 29719
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SpatializerHelper_get_SpatializerOptionExists_mDB3AE9F1CBFC53D9670E470DEC9EC56E9E58109B (const RuntimeMethod* method) 
 {
 	{
@@ -609,7 +609,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SpatializerHelper_get_SpatializerOptionE
 		return (bool)1;
 	}
 }
-// Method Definition Index: 29715
+// Method Definition Index: 29720
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SpatializerHelper_TurnOnSpatializerIfEnabled_m7095289E4B50FC25986DDE6D97CC8272263860C7 (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* ___0_source, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -696,7 +696,7 @@ IL_0041:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 29716
+// Method Definition Index: 29721
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UtilStrings_TrimSpace_m2C154BCACBB0462F143FF824DADD63C26D18E9E3 (String_t* ___0_untrimmed, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -731,7 +731,7 @@ IL_000e:
 		return L_4;
 	}
 }
-// Method Definition Index: 29717
+// Method Definition Index: 29722
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UtilStrings_ReplaceUnsafeChars_m39A7700249D31AF4EF6E3D5AE7773CD539DCD247 (String_t* ___0_source, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -777,7 +777,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UtilStrings_ReplaceUnsafeChars_m39A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 29720
+// Method Definition Index: 29725
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AppStoreSetting__ctor_m4C77D6B38161898E220AF349E3CC7B13424C6A9F (AppStoreSetting_t020BC1DC24A788367768C4D6DDF1CADC5F72C644* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -805,7 +805,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AppStoreSetting__ctor_m4C77D6B38161898E2
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 29721
+// Method Definition Index: 29726
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AppInfo_t7E7F79D13B2D6D9AF3D0E5F079B5EC2AC99070E9* AppStoreSettings_getAppInfo_mB10601F713314A70BC60C0DAE08010040D3A9746 (AppStoreSettings_tDE340F48ABAE94BFEB0F13767454A1BD9476635A* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -854,7 +854,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AppInfo_t7E7F79D13B2D6D9AF3D0E5F079B5EC2AC990
 		return L_11;
 	}
 }
-// Method Definition Index: 29722
+// Method Definition Index: 29727
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AppStoreSettings__ctor_m659587E1E54368E4E6B526C45E54E03E4F4265C5 (AppStoreSettings_tDE340F48ABAE94BFEB0F13767454A1BD9476635A* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -918,7 +918,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AppStoreSettings__ctor_m659587E1E54368E4
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
-// Method Definition Index: 40218
+// Method Definition Index: 40223
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AppInfo_set_clientId_mE97586CA9FDE07E5A82C8C41A04F3DE38369DB00_inline (AppInfo_t7E7F79D13B2D6D9AF3D0E5F079B5EC2AC99070E9* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -928,7 +928,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AppInfo_set_clientId_mE97586
 		return;
 	}
 }
-// Method Definition Index: 40220
+// Method Definition Index: 40225
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AppInfo_set_clientKey_mBE968EDBEE592ED0913D646F07BB1160BF4B282F_inline (AppInfo_t7E7F79D13B2D6D9AF3D0E5F079B5EC2AC99070E9* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -938,7 +938,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AppInfo_set_clientKey_mBE968
 		return;
 	}
 }
-// Method Definition Index: 40214
+// Method Definition Index: 40219
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AppInfo_set_appId_mCB256C6166BF2547988881FE3AC1BB688629A1FF_inline (AppInfo_t7E7F79D13B2D6D9AF3D0E5F079B5EC2AC99070E9* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -948,7 +948,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AppInfo_set_appId_mCB256C616
 		return;
 	}
 }
-// Method Definition Index: 40216
+// Method Definition Index: 40221
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AppInfo_set_appKey_mAD5C40DF05CFDBE4B0D34D8EF46D8354F4F2FE5A_inline (AppInfo_t7E7F79D13B2D6D9AF3D0E5F079B5EC2AC99070E9* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -958,7 +958,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AppInfo_set_appKey_mAD5C40DF
 		return;
 	}
 }
-// Method Definition Index: 40222
+// Method Definition Index: 40227
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AppInfo_set_debug_m58D1CA1D263A581B8C3ACC17F5DED3D90E9563C5_inline (AppInfo_t7E7F79D13B2D6D9AF3D0E5F079B5EC2AC99070E9* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{

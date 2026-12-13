@@ -188,7 +188,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaProxy__ctor_m2832886A0E1BBF67
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 40249
+// Method Definition Index: 40254
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PurchaseService_Purchase_m98DEB6D499009028177701CEF567C75328A9A82C (String_t* ___0_productCode, String_t* ___1_gameOrderId, RuntimeObject* ___2_listener, String_t* ___3_developerPayload, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -263,7 +263,7 @@ IL_004f:
 		return;
 	}
 }
-// Method Definition Index: 40250
+// Method Definition Index: 40255
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PurchaseService_ValidateReceipt_m32770BAA4D4A319F46FFFFE927E7ACC5ADA090E7 (String_t* ___0_gameOrderId, RuntimeObject* ___1_listener, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -299,7 +299,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PurchaseService_ValidateReceipt_m32770BA
 		return;
 	}
 }
-// Method Definition Index: 40251
+// Method Definition Index: 40256
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PurchaseService__cctor_m2CA68930922B244296EF6A2B59B08ED521DCE41F (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -326,7 +326,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PurchaseService__cctor_m2CA68930922B2442
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 40252
+// Method Definition Index: 40257
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PurchaseForwardCallback__ctor_mBC85E7E661F043A3A90CFF339EDAD5708AC4EE78 (PurchaseForwardCallback_tC2ECB32254BD4E737EC84E380F7A397002A91A99* __this, RuntimeObject* ___0_purchaseListener, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
