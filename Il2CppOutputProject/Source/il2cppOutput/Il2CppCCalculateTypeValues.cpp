@@ -37459,6 +37459,7 @@ struct CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A  : public Mo
 	int32_t ____state;
 	float ___fadeInTime;
 	float ___fadeOutTime;
+	float ___playbackRetryTimer;
 	int32_t ___manualZoneCount;
 	Dictionary_2_tA2B6835E605C3F234925E10C9167AC580246DF94* ___playerZoneContacts;
 	PlaySoundResult_tC80DDE04F4A72B80791A0E79DB78708E1160BF96* ___currentSound;

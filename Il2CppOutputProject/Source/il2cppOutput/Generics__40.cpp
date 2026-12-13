@@ -23532,7 +23532,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__cctor_mE600C905A86B16B075E959BFF
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 23015
+// Method Definition Index: 23018
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LocalizeTargetDesc_Type_2_CanLocalize_mFBF9714A45AE273AF61AF96DC881BE97F0EF74B2_gshared (LocalizeTargetDesc_Type_2_t8583B302B2C967335BB39BF3F179CBEE0AB08D6B* __this, Localize_t9C70AC27B3E8D1C3A07A61E297F3D0453D09A310* ___0_cmp, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23553,7 +23553,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LocalizeTargetDesc_Type_2_CanLocalize_mF
 		return L_2;
 	}
 }
-// Method Definition Index: 23016
+// Method Definition Index: 23019
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ILocalizeTarget_tA1CCE755798B53586A4F700BB5EE423F7ED95882* LocalizeTargetDesc_Type_2_CreateTarget_m87AC1604EC609C65E29DB9E45AA1BA0EE56D1B9B_gshared (LocalizeTargetDesc_Type_2_t8583B302B2C967335BB39BF3F179CBEE0AB08D6B* __this, Localize_t9C70AC27B3E8D1C3A07A61E297F3D0453D09A310* ___0_cmp, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23600,7 +23600,7 @@ IL_0017:
 		return (ILocalizeTarget_tA1CCE755798B53586A4F700BB5EE423F7ED95882*)L_5;
 	}
 }
-// Method Definition Index: 23017
+// Method Definition Index: 23020
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LocalizeTargetDesc_Type_2__ctor_mBEBC26F7F10F59FBB188AF82093021A1D1323BCF_gshared (LocalizeTargetDesc_Type_2_t8583B302B2C967335BB39BF3F179CBEE0AB08D6B* __this, const RuntimeMethod* method) 
 {
 	{
@@ -23616,7 +23616,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LocalizeTargetDesc_Type_2__ctor_mBEBC26F
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 23008
+// Method Definition Index: 23011
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ILocalizeTarget_tA1CCE755798B53586A4F700BB5EE423F7ED95882* LocalizeTargetDesc_1_CreateTarget_m7DCFC91150A6102B964AB727F65009C710B9DBC2_gshared (LocalizeTargetDesc_1_tB2B90B27C780825A44929BBC2A0C24D38C047592* __this, Localize_t9C70AC27B3E8D1C3A07A61E297F3D0453D09A310* ___0_cmp, const RuntimeMethod* method) 
 {
 	{
@@ -23626,7 +23626,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ILocalizeTarget_tA1CCE755798B53586A4F700BB5EE
 		return (ILocalizeTarget_tA1CCE755798B53586A4F700BB5EE423F7ED95882*)L_0;
 	}
 }
-// Method Definition Index: 23009
+// Method Definition Index: 23012
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* LocalizeTargetDesc_1_GetTargetType_m0019F59A6FFFAED4E177C7DEC2472CF416222230_gshared (LocalizeTargetDesc_1_tB2B90B27C780825A44929BBC2A0C24D38C047592* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23644,7 +23644,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* LocalizeTargetDesc_1_GetTargetType_m0
 		return L_1;
 	}
 }
-// Method Definition Index: 23010
+// Method Definition Index: 23013
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LocalizeTargetDesc_1__ctor_mDF7010C5A2038799B96503E4D993975BC1BD5A75_gshared (LocalizeTargetDesc_1_tB2B90B27C780825A44929BBC2A0C24D38C047592* __this, const RuntimeMethod* method) 
 {
 	{
@@ -23660,7 +23660,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LocalizeTargetDesc_1__ctor_mDF7010C5A203
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 23006
+// Method Definition Index: 23009
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LocalizeTarget_1_IsValid_mB742D38BB5869B48D09605CDC1000D3C11F0F15A_gshared (LocalizeTarget_1_t4BA41A2EDEEA9E7B013AB30882307FEC4236C2A4* __this, Localize_t9C70AC27B3E8D1C3A07A61E297F3D0453D09A310* ___0_cmp, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23751,7 +23751,7 @@ IL_006b:
 		return L_16;
 	}
 }
-// Method Definition Index: 23007
+// Method Definition Index: 23010
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LocalizeTarget_1__ctor_mD49617ECC9FF5BBAFE8E956C55D73751C17932D7_gshared (LocalizeTarget_1_t4BA41A2EDEEA9E7B013AB30882307FEC4236C2A4* __this, const RuntimeMethod* method) 
 {
 	{

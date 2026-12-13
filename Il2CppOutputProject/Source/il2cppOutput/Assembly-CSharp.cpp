@@ -758,6 +758,7 @@ IL2CPP_EXTERN_C String_t* _stringLiteral600C69D8D5BF8E3F4A4EE3D5D9D636CD52C090D9
 IL2CPP_EXTERN_C String_t* _stringLiteral60FF8BAD1167BAB4AD399BFC03EC4B8AA20B6D54;
 IL2CPP_EXTERN_C String_t* _stringLiteral61BD9C3A14CCB5F1507D412589AE010C0F1768A4;
 IL2CPP_EXTERN_C String_t* _stringLiteral625813A2B8FCDA5C43D7F18819D7940D97E755A1;
+IL2CPP_EXTERN_C String_t* _stringLiteral639FD843A21937E3483642AE3CC9BD3BD26DBBDA;
 IL2CPP_EXTERN_C String_t* _stringLiteral63D30199207595D4F227CD3E39E842CAA71183E0;
 IL2CPP_EXTERN_C String_t* _stringLiteral65299A42C13BE097DC0A36720CAD1EBADE923263;
 IL2CPP_EXTERN_C String_t* _stringLiteral67BEC592386C17C68CF044FFB14169A1073AC7EB;
@@ -858,6 +859,7 @@ IL2CPP_EXTERN_C String_t* _stringLiteralF236C84D259AAD5613B8329756D9559A33D9CE53
 IL2CPP_EXTERN_C String_t* _stringLiteralF2B6D764F5C4D1527F892C79BA43669070E37785;
 IL2CPP_EXTERN_C String_t* _stringLiteralF340AF480A8BBD2CFDD91AEAC19BDD1CA5E01C64;
 IL2CPP_EXTERN_C String_t* _stringLiteralF3C6C902DBF80139640F6554F0C3392016A8ADF7;
+IL2CPP_EXTERN_C String_t* _stringLiteralF5832946A9901A0EC6058B48C04305F893F93F45;
 IL2CPP_EXTERN_C String_t* _stringLiteralF65E7720DA81BEDE300125CFB769E532CF36A12F;
 IL2CPP_EXTERN_C String_t* _stringLiteralF944DCD635F9801F7AC90A407FBC479964DEC024;
 IL2CPP_EXTERN_C String_t* _stringLiteralF97E2D16C3B6F09C3CDBC8F1645866F262A03414;
@@ -3577,6 +3579,7 @@ struct CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A  : public Mo
 	int32_t ____state;
 	float ___fadeInTime;
 	float ___fadeOutTime;
+	float ___playbackRetryTimer;
 	int32_t ___manualZoneCount;
 	Dictionary_2_tA2B6835E605C3F234925E10C9167AC580246DF94* ___playerZoneContacts;
 	PlaySoundResult_tC80DDE04F4A72B80791A0E79DB78708E1160BF96* ___currentSound;
@@ -6727,6 +6730,7 @@ inline PuertaFinal_t16F95D0FAE408DBCB973B5A4DF32693F72B31794* Object_FindObjectO
 {
 	return ((  PuertaFinal_t16F95D0FAE408DBCB973B5A4DF32693F72B31794* (*) (const RuntimeMethod*))Object_FindObjectOfType_TisRuntimeObject_m02DFBF011F3B59F777A5E521DB2A116DD496E968_gshared)(method);
 }
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Debug_LogError_m94F967AB31244EACE68C3BE1DD85B69ED3334C0E (RuntimeObject* ___0_message, Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___1_context, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameObject__ctor_m37D512B05D292F954792225E6C6EEE95293A9B88 (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, String_t* ___0_name, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56 (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_value, const RuntimeMethod* method) ;
@@ -6850,6 +6854,7 @@ inline int32_t Dictionary_2_get_Count_m779B2D6EB7BF74C231EF1D79DF5133D11C0DFB5B 
 }
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR SoundGroupVariation_tD53F3B1B9896DEF7C90FA02CC56EC7324AC27216* PlaySoundResult_get_ActingVariation_m1DE367A54B194ABD7A367AA0302E32518FC5FBC0_inline (PlaySoundResult_tC80DDE04F4A72B80791A0E79DB78708E1160BF96* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SoundGroupVariation_get_IsPlaying_m6B0352CB1F4734105C8B077B4A12DF3617B7C340 (SoundGroupVariation_tD53F3B1B9896DEF7C90FA02CC56EC7324AC27216* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MasterAudio_IsSoundGroupPlaying_m8BEDC3531DF67FC710C0139A127BD3C21F1CE4DB (String_t* ___0_sType, const RuntimeMethod* method) ;
 inline BoxColliderU5BU5D_t480DB1FE94F3AF43170D4B8704490BF6CB1F9370* Component_GetComponents_TisBoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23_m2611ACE5D41009D47209D1E7C586702922A8A526 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method)
 {
 	return ((  BoxColliderU5BU5D_t480DB1FE94F3AF43170D4B8704490BF6CB1F9370* (*) (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*, const RuntimeMethod*))Component_GetComponents_TisRuntimeObject_m35447B0B07F9C06A1AF846E482EC6FEB09D2436F_gshared)(__this, method);
@@ -6859,22 +6864,27 @@ inline CustomAmbientAudioZoneU5BU5D_tCC851B7B369BA049380315C2AD0991E628A11C04* C
 {
 	return ((  CustomAmbientAudioZoneU5BU5D_tCC851B7B369BA049380315C2AD0991E628A11C04* (*) (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*, bool, const RuntimeMethod*))Component_GetComponentsInChildren_TisRuntimeObject_m90734C3A39A158985239CB90DE2F0792F1D99926_gshared)(__this, ___0_includeInactive, method);
 }
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool CustomAmbientAudio_get_HasActiveZone_m721BADB5C7ED1915F7C77625CFE2EF4070EF6E2E (CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t CustomAmbientAudio_get_state_mB957EB13CC3EB3C350F57643C931DDC81AA01720_inline (CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool CustomAmbientAudio_get_HasPlayingSoundHandle_m367C02D8401C3BF249448C1D37E157CAF0CA9266 (CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A* __this, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MasterAudio_IsSoundGroupPlaying_m8BEDC3531DF67FC710C0139A127BD3C21F1CE4DB (String_t* ___0_sType, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool CustomAmbientAudio_get_IsSoundGroupPlaying_m3CE76BE63CD4780A0685221A12B8BAECC3CAC099 (CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Time_get_unscaledDeltaTime_mF057EECA857E5C0F90A3F910D26D3EE59F27C4B5 (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomAmbientAudio_StartAmbient_m5C3865FE5AAB6FF57A1217BBEBA495E06889B7A5 (CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomAmbientAudio_FadeIn_m370A2774543FDF300437BFE40A331BA55587070A (CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A* CustomAmbientAudio_FindPlayingManagerForSoundGroup_m23E0CE0518FB4D3439E8AB591AAC9708B87BC48A (CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MasterAudioGroup_t5B17A4AB9FB367386123107B3E9C55D1D0263F1B* SoundGroupVariation_get_ParentGroup_mD7F1A922CCF0E44AF787FCF3F132795E36039CCD (SoundGroupVariation_tD53F3B1B9896DEF7C90FA02CC56EC7324AC27216* __this, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float MasterAudioGroup_get_OriginalVolume_m39830EA1F72061A84D3B92EC0933C0F65F6332FD_inline (MasterAudioGroup_t5B17A4AB9FB367386123107B3E9C55D1D0263F1B* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SoundGroupVariation_FadeToVolume_mD262DC52A556396BC519AF85078FF2B8441ECC90 (SoundGroupVariation_tD53F3B1B9896DEF7C90FA02CC56EC7324AC27216* __this, float ___0_newVolume, float ___1_fadeTime, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t CustomAmbientAudio_get_state_mB957EB13CC3EB3C350F57643C931DDC81AA01720_inline (CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomAmbientAudio_OnFadeInFinished_m7FA562AF7488F2D1AEE344FADACBC0CF73CEE5F8 (CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool CustomAmbientAudio_HasOtherActiveManagerForSameSoundGroup_m0E19E07C80018D02C65326F2DE1D43576C45B8AE (CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MasterAudio_FadeOutAllOfSound_m329057B1F1F301221B9AF9AF08DFCD52E3B76218 (String_t* ___0_sType, float ___1_fadeTime, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomAmbientAudio_OnFadeOutFinished_mE32A918DE5185A78CB7FF5DD12BBF25AF0FBC59C (CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SoundGroupVariation_Stop_mB6418FD4E3C447E419412FD209F28D121A1634FF (SoundGroupVariation_tD53F3B1B9896DEF7C90FA02CC56EC7324AC27216* __this, bool ___0_stopEndDetection, bool ___1_skipLinked, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MasterAudio_StopAllOfSound_m351288C2D23CFF4ECA3D4311A37F7528826F51DC (String_t* ___0_sType, const RuntimeMethod* method) ;
 inline CustomAmbientAudioU5BU5D_tDFD9BC41CE1CFC988F374318FA198BD1300B2C2F* Object_FindObjectsOfType_TisCustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A_m82ABBB38C5AECA2AB2B0D7BDD1B23CB42B51F7C0 (const RuntimeMethod* method)
 {
 	return ((  CustomAmbientAudioU5BU5D_tDFD9BC41CE1CFC988F374318FA198BD1300B2C2F* (*) (const RuntimeMethod*))Object_FindObjectsOfType_TisRuntimeObject_m0B4DF4B8AB4C71E0F471BC9D0440B40844DA221D_gshared)(method);
 }
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool CustomAmbientAudio_get_HasActiveZone_m721BADB5C7ED1915F7C77625CFE2EF4070EF6E2E (CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1 (String_t* ___0_a, String_t* ___1_b, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Component_CompareTag_mE6F8897E84F12DF12D302FFC4D58204D51096FC5 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, String_t* ___0_tag, const RuntimeMethod* method) ;
 inline Jugador_t8B9871104F05B4960D04B87849EAF14F0EFC5029* Component_GetComponentInParent_TisJugador_t8B9871104F05B4960D04B87849EAF14F0EFC5029_m4915FE5881C4658CA310C871E132FC89A9A32044 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method)
@@ -6954,7 +6964,6 @@ inline int32_t List_1_get_Count_m8D408B57AE7C2D791BB61817BBC93B84537AB617_inline
 {
 	return ((  int32_t (*) (List_1_t58F89DEDCD7DABB0CFB009AAD9C0CFE061592252*, const RuntimeMethod*))List_1_get_Count_m4407E4C389F22B8CEC282C15D56516658746C383_gshared_inline)(__this, method);
 }
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomAmbientAudio_StartAmbient_m5C3865FE5AAB6FF57A1217BBEBA495E06889B7A5 (CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomAmbientAudio_FadeOut_m7ECC2FB105A47A95E8DB2685AA8AA5E838786F34 (CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Physics_SyncTransforms_mB88B6B27C24234D18846F614F9AE674976A5F1CA (const RuntimeMethod* method) ;
 inline ColliderU5BU5D_t94A9D70F63D095AFF2A9B4613012A5F7F3141787* Component_GetComponentsInChildren_TisCollider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76_m6FCDC69D916F8EB31E6219C8FB86B8BD98D146B3 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, bool ___0_includeInactive, const RuntimeMethod* method)
@@ -23972,23 +23981,23 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CamaraFinal_Awake_m0BF8EB359D3936DD8645A
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CamaraFinal.cs:16>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CamaraFinal.cs:14>
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		Jugador_t8B9871104F05B4960D04B87849EAF14F0EFC5029* L_0;
 		L_0 = Object_FindObjectOfType_TisJugador_t8B9871104F05B4960D04B87849EAF14F0EFC5029_mA01F287D7A3E5AAE81E026A93E813A49A3B8C733(Object_FindObjectOfType_TisJugador_t8B9871104F05B4960D04B87849EAF14F0EFC5029_mA01F287D7A3E5AAE81E026A93E813A49A3B8C733_RuntimeMethod_var);
 		__this->___jugador = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___jugador), (void*)L_0);
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CamaraFinal.cs:17>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CamaraFinal.cs:15>
 		Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* L_1;
 		L_1 = Component_GetComponent_TisAnimator_t8A52E42AE54F76681838FE9E632683EF3952E883_m1C9FCB4BBE56BEC6BDEF6E4BA1E5DFF91614D7CE(__this, Component_GetComponent_TisAnimator_t8A52E42AE54F76681838FE9E632683EF3952E883_m1C9FCB4BBE56BEC6BDEF6E4BA1E5DFF91614D7CE_RuntimeMethod_var);
 		__this->___animator = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___animator), (void*)L_1);
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CamaraFinal.cs:18>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CamaraFinal.cs:16>
 		PuertaFinal_t16F95D0FAE408DBCB973B5A4DF32693F72B31794* L_2;
 		L_2 = Object_FindObjectOfType_TisPuertaFinal_t16F95D0FAE408DBCB973B5A4DF32693F72B31794_m6E6D5A84BD3FF88BFDB7D9146357DA5040652036(Object_FindObjectOfType_TisPuertaFinal_t16F95D0FAE408DBCB973B5A4DF32693F72B31794_m6E6D5A84BD3FF88BFDB7D9146357DA5040652036_RuntimeMethod_var);
 		__this->___puertaFinal = L_2;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___puertaFinal), (void*)L_2);
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CamaraFinal.cs:19>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CamaraFinal.cs:17>
 		return;
 	}
 }
@@ -23998,21 +24007,114 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CamaraFinal_Final_mC14353308E670366CFF31
 	static bool s_Il2CppMethodInitialized;
 	if (!s_Il2CppMethodInitialized)
 	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Component_GetComponent_TisAnimator_t8A52E42AE54F76681838FE9E632683EF3952E883_m1C9FCB4BBE56BEC6BDEF6E4BA1E5DFF91614D7CE_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MrMeatBehaviour_t40E81218E61D1E54D1C15DBE98E1C6A782ADAC9C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_FindObjectOfType_TisJugador_t8B9871104F05B4960D04B87849EAF14F0EFC5029_mA01F287D7A3E5AAE81E026A93E813A49A3B8C733_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral0AB6C572D0E1073178FAC1D621B4F74B3DD02178);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralF5832946A9901A0EC6058B48C04305F893F93F45);
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CamaraFinal.cs:23>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CamaraFinal.cs:21>
 		MrMeatBehaviour_t40E81218E61D1E54D1C15DBE98E1C6A782ADAC9C* L_0 = ((MrMeatBehaviour_t40E81218E61D1E54D1C15DBE98E1C6A782ADAC9C_StaticFields*)il2cpp_codegen_static_fields_for(MrMeatBehaviour_t40E81218E61D1E54D1C15DBE98E1C6A782ADAC9C_il2cpp_TypeInfo_var))->___instance;
-		NullCheck(L_0);
-		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_1;
-		L_1 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_0, NULL);
-		NullCheck(L_1);
-		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_1, (bool)0, NULL);
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_1;
+		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_001d;
+		}
+	}
+	{
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CamaraFinal.cs:22>
+		MrMeatBehaviour_t40E81218E61D1E54D1C15DBE98E1C6A782ADAC9C* L_2 = ((MrMeatBehaviour_t40E81218E61D1E54D1C15DBE98E1C6A782ADAC9C_StaticFields*)il2cpp_codegen_static_fields_for(MrMeatBehaviour_t40E81218E61D1E54D1C15DBE98E1C6A782ADAC9C_il2cpp_TypeInfo_var))->___instance;
+		NullCheck(L_2);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_3;
+		L_3 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_2, NULL);
+		NullCheck(L_3);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_3, (bool)0, NULL);
+	}
+
+IL_001d:
+	{
 		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CamaraFinal.cs:24>
-		MonoBehaviour_Invoke_mF724350C59362B0F1BFE26383209A274A29A63FB(__this, _stringLiteral0AB6C572D0E1073178FAC1D621B4F74B3DD02178, (1.5f), NULL);
+		Jugador_t8B9871104F05B4960D04B87849EAF14F0EFC5029* L_4 = __this->___jugador;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_5;
+		L_5 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_4, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_5)
+		{
+			goto IL_0036;
+		}
+	}
+	{
 		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CamaraFinal.cs:25>
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		Jugador_t8B9871104F05B4960D04B87849EAF14F0EFC5029* L_6;
+		L_6 = Object_FindObjectOfType_TisJugador_t8B9871104F05B4960D04B87849EAF14F0EFC5029_mA01F287D7A3E5AAE81E026A93E813A49A3B8C733(Object_FindObjectOfType_TisJugador_t8B9871104F05B4960D04B87849EAF14F0EFC5029_mA01F287D7A3E5AAE81E026A93E813A49A3B8C733_RuntimeMethod_var);
+		__this->___jugador = L_6;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___jugador), (void*)L_6);
+	}
+
+IL_0036:
+	{
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CamaraFinal.cs:26>
+		Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* L_7 = __this->___animator;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_8;
+		L_8 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_7, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_8)
+		{
+			goto IL_0050;
+		}
+	}
+	{
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CamaraFinal.cs:27>
+		Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* L_9;
+		L_9 = Component_GetComponent_TisAnimator_t8A52E42AE54F76681838FE9E632683EF3952E883_m1C9FCB4BBE56BEC6BDEF6E4BA1E5DFF91614D7CE(__this, Component_GetComponent_TisAnimator_t8A52E42AE54F76681838FE9E632683EF3952E883_m1C9FCB4BBE56BEC6BDEF6E4BA1E5DFF91614D7CE_RuntimeMethod_var);
+		__this->___animator = L_9;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___animator), (void*)L_9);
+	}
+
+IL_0050:
+	{
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CamaraFinal.cs:29>
+		Jugador_t8B9871104F05B4960D04B87849EAF14F0EFC5029* L_10 = __this->___jugador;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_11;
+		L_11 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_10, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (L_11)
+		{
+			goto IL_006c;
+		}
+	}
+	{
+		Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* L_12 = __this->___animator;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_13;
+		L_13 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_12, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_13)
+		{
+			goto IL_0078;
+		}
+	}
+
+IL_006c:
+	{
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CamaraFinal.cs:31>
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_LogError_m94F967AB31244EACE68C3BE1DD85B69ED3334C0E(_stringLiteralF5832946A9901A0EC6058B48C04305F893F93F45, __this, NULL);
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CamaraFinal.cs:32>
+		return;
+	}
+
+IL_0078:
+	{
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CamaraFinal.cs:35>
+		MonoBehaviour_Invoke_mF724350C59362B0F1BFE26383209A274A29A63FB(__this, _stringLiteral0AB6C572D0E1073178FAC1D621B4F74B3DD02178, (1.5f), NULL);
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CamaraFinal.cs:36>
 		return;
 	}
 }
@@ -24022,58 +24124,136 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CamaraFinal_Abrir_m516635E7857FA737BD9AD
 	static bool s_Il2CppMethodInitialized;
 	if (!s_Il2CppMethodInitialized)
 	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Component_GetComponent_TisAnimator_t8A52E42AE54F76681838FE9E632683EF3952E883_m1C9FCB4BBE56BEC6BDEF6E4BA1E5DFF91614D7CE_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameObject_t76FEDD663AB33C991A9C9A23129337651094216F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_FindObjectOfType_TisJugador_t8B9871104F05B4960D04B87849EAF14F0EFC5029_mA01F287D7A3E5AAE81E026A93E813A49A3B8C733_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral56A3CB819651E277A0152BBC3B573F862DA96556);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral639FD843A21937E3483642AE3CC9BD3BD26DBBDA);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralF07EDAD214D6DEAB0EBD74B5A3D3502441A79573);
 		s_Il2CppMethodInitialized = true;
 	}
 	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* V_0 = NULL;
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CamaraFinal.cs:29>
-		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*)il2cpp_codegen_object_new(GameObject_t76FEDD663AB33C991A9C9A23129337651094216F_il2cpp_TypeInfo_var);
-		GameObject__ctor_m37D512B05D292F954792225E6C6EEE95293A9B88(L_0, _stringLiteralF07EDAD214D6DEAB0EBD74B5A3D3502441A79573, NULL);
-		V_0 = L_0;
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CamaraFinal.cs:30>
-		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_1 = V_0;
-		NullCheck(L_1);
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_2;
-		L_2 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_1, NULL);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3;
-		L_3 = Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline(NULL);
-		NullCheck(L_2);
-		Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156(L_2, L_3, NULL);
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CamaraFinal.cs:31>
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_4;
-		L_4 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
-		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_5 = V_0;
-		NullCheck(L_5);
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_6;
-		L_6 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_5, NULL);
-		NullCheck(L_4);
-		Transform_set_parent_m9BD5E563B539DD5BEC342736B03F97B38A243234(L_4, L_6, NULL);
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CamaraFinal.cs:32>
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_7;
-		L_7 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8;
-		L_8 = Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline(NULL);
-		NullCheck(L_7);
-		Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156(L_7, L_8, NULL);
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CamaraFinal.cs:33>
-		Jugador_t8B9871104F05B4960D04B87849EAF14F0EFC5029* L_9 = __this->___jugador;
-		NullCheck(L_9);
-		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_10;
-		L_10 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_9, NULL);
-		NullCheck(L_10);
-		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_10, (bool)0, NULL);
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CamaraFinal.cs:34>
-		Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* L_11 = __this->___animator;
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CamaraFinal.cs:40>
+		Jugador_t8B9871104F05B4960D04B87849EAF14F0EFC5029* L_0 = __this->___jugador;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_1;
+		L_1 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_0019;
+		}
+	}
+	{
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CamaraFinal.cs:41>
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		Jugador_t8B9871104F05B4960D04B87849EAF14F0EFC5029* L_2;
+		L_2 = Object_FindObjectOfType_TisJugador_t8B9871104F05B4960D04B87849EAF14F0EFC5029_mA01F287D7A3E5AAE81E026A93E813A49A3B8C733(Object_FindObjectOfType_TisJugador_t8B9871104F05B4960D04B87849EAF14F0EFC5029_mA01F287D7A3E5AAE81E026A93E813A49A3B8C733_RuntimeMethod_var);
+		__this->___jugador = L_2;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___jugador), (void*)L_2);
+	}
+
+IL_0019:
+	{
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CamaraFinal.cs:42>
+		Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* L_3 = __this->___animator;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_4;
+		L_4 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_3, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_4)
+		{
+			goto IL_0033;
+		}
+	}
+	{
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CamaraFinal.cs:43>
+		Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* L_5;
+		L_5 = Component_GetComponent_TisAnimator_t8A52E42AE54F76681838FE9E632683EF3952E883_m1C9FCB4BBE56BEC6BDEF6E4BA1E5DFF91614D7CE(__this, Component_GetComponent_TisAnimator_t8A52E42AE54F76681838FE9E632683EF3952E883_m1C9FCB4BBE56BEC6BDEF6E4BA1E5DFF91614D7CE_RuntimeMethod_var);
+		__this->___animator = L_5;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___animator), (void*)L_5);
+	}
+
+IL_0033:
+	{
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CamaraFinal.cs:45>
+		Jugador_t8B9871104F05B4960D04B87849EAF14F0EFC5029* L_6 = __this->___jugador;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_7;
+		L_7 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_6, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (L_7)
+		{
+			goto IL_004f;
+		}
+	}
+	{
+		Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* L_8 = __this->___animator;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_9;
+		L_9 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_8, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_9)
+		{
+			goto IL_005b;
+		}
+	}
+
+IL_004f:
+	{
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CamaraFinal.cs:47>
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_LogError_m94F967AB31244EACE68C3BE1DD85B69ED3334C0E(_stringLiteral639FD843A21937E3483642AE3CC9BD3BD26DBBDA, __this, NULL);
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CamaraFinal.cs:48>
+		return;
+	}
+
+IL_005b:
+	{
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CamaraFinal.cs:51>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_10 = (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*)il2cpp_codegen_object_new(GameObject_t76FEDD663AB33C991A9C9A23129337651094216F_il2cpp_TypeInfo_var);
+		GameObject__ctor_m37D512B05D292F954792225E6C6EEE95293A9B88(L_10, _stringLiteralF07EDAD214D6DEAB0EBD74B5A3D3502441A79573, NULL);
+		V_0 = L_10;
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CamaraFinal.cs:52>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_11 = V_0;
 		NullCheck(L_11);
-		Behaviour_set_enabled_mF1DCFE60EB09E0529FE9476CA804A3AA2D72B16A(L_11, (bool)1, NULL);
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CamaraFinal.cs:35>
-		Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* L_12 = __this->___animator;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_12;
+		L_12 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_11, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_13;
+		L_13 = Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline(NULL);
 		NullCheck(L_12);
-		Animator_Play_m0F6A9F84B2E256E644D56C34A7A9BD622CB00FF9(L_12, _stringLiteral56A3CB819651E277A0152BBC3B573F862DA96556, NULL);
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CamaraFinal.cs:36>
+		Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156(L_12, L_13, NULL);
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CamaraFinal.cs:53>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_14;
+		L_14 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_15 = V_0;
+		NullCheck(L_15);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_16;
+		L_16 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_15, NULL);
+		NullCheck(L_14);
+		Transform_set_parent_m9BD5E563B539DD5BEC342736B03F97B38A243234(L_14, L_16, NULL);
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CamaraFinal.cs:54>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_17;
+		L_17 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_18;
+		L_18 = Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline(NULL);
+		NullCheck(L_17);
+		Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156(L_17, L_18, NULL);
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CamaraFinal.cs:56>
+		Jugador_t8B9871104F05B4960D04B87849EAF14F0EFC5029* L_19 = __this->___jugador;
+		NullCheck(L_19);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_20;
+		L_20 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_19, NULL);
+		NullCheck(L_20);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_20, (bool)0, NULL);
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CamaraFinal.cs:57>
+		Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* L_21 = __this->___animator;
+		NullCheck(L_21);
+		Behaviour_set_enabled_mF1DCFE60EB09E0529FE9476CA804A3AA2D72B16A(L_21, (bool)1, NULL);
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CamaraFinal.cs:58>
+		Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* L_22 = __this->___animator;
+		NullCheck(L_22);
+		Animator_Play_m0F6A9F84B2E256E644D56C34A7A9BD622CB00FF9(L_22, _stringLiteral56A3CB819651E277A0152BBC3B573F862DA96556, NULL);
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CamaraFinal.cs:59>
 		return;
 	}
 }
@@ -24084,6 +24264,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CamaraFinal_CogerChica_m6D9B3647B3A6CC47
 	if (!s_Il2CppMethodInitialized)
 	{
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ObjetosEnMano_tB2C98BBB36790236297828E7F99A9FA87E8D2777_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&PuertaFinal_t16F95D0FAE408DBCB973B5A4DF32693F72B31794_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral049A01371F13339775FE96518529F781ED5C258D);
@@ -24091,19 +24272,61 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CamaraFinal_CogerChica_m6D9B3647B3A6CC47
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CamaraFinal.cs:40>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CamaraFinal.cs:63>
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(_stringLiteral049A01371F13339775FE96518529F781ED5C258D, NULL);
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CamaraFinal.cs:41>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CamaraFinal.cs:65>
 		PuertaFinal_t16F95D0FAE408DBCB973B5A4DF32693F72B31794* L_0 = ((PuertaFinal_t16F95D0FAE408DBCB973B5A4DF32693F72B31794_StaticFields*)il2cpp_codegen_static_fields_for(PuertaFinal_t16F95D0FAE408DBCB973B5A4DF32693F72B31794_il2cpp_TypeInfo_var))->___puertaFinal;
-		NullCheck(L_0);
-		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_1 = L_0->___mujer_en_la_cama;
-		NullCheck(L_1);
-		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_1, (bool)0, NULL);
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CamaraFinal.cs:42>
-		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_2 = ((ObjetosEnMano_tB2C98BBB36790236297828E7F99A9FA87E8D2777_StaticFields*)il2cpp_codegen_static_fields_for(ObjetosEnMano_tB2C98BBB36790236297828E7F99A9FA87E8D2777_il2cpp_TypeInfo_var))->___mujer;
-		ObjetosEnMano_activar_elemento_m99AB890ACC5922CB819B11AEFC89DE07D83B28B0(L_2, _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709, NULL);
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CamaraFinal.cs:43>
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_1;
+		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_0039;
+		}
+	}
+	{
+		PuertaFinal_t16F95D0FAE408DBCB973B5A4DF32693F72B31794* L_2 = ((PuertaFinal_t16F95D0FAE408DBCB973B5A4DF32693F72B31794_StaticFields*)il2cpp_codegen_static_fields_for(PuertaFinal_t16F95D0FAE408DBCB973B5A4DF32693F72B31794_il2cpp_TypeInfo_var))->___puertaFinal;
+		NullCheck(L_2);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_3 = L_2->___mujer_en_la_cama;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_4;
+		L_4 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_3, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_4)
+		{
+			goto IL_0039;
+		}
+	}
+	{
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CamaraFinal.cs:66>
+		PuertaFinal_t16F95D0FAE408DBCB973B5A4DF32693F72B31794* L_5 = ((PuertaFinal_t16F95D0FAE408DBCB973B5A4DF32693F72B31794_StaticFields*)il2cpp_codegen_static_fields_for(PuertaFinal_t16F95D0FAE408DBCB973B5A4DF32693F72B31794_il2cpp_TypeInfo_var))->___puertaFinal;
+		NullCheck(L_5);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_6 = L_5->___mujer_en_la_cama;
+		NullCheck(L_6);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_6, (bool)0, NULL);
+	}
+
+IL_0039:
+	{
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CamaraFinal.cs:68>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_7 = ((ObjetosEnMano_tB2C98BBB36790236297828E7F99A9FA87E8D2777_StaticFields*)il2cpp_codegen_static_fields_for(ObjetosEnMano_tB2C98BBB36790236297828E7F99A9FA87E8D2777_il2cpp_TypeInfo_var))->___mujer;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_8;
+		L_8 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_7, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_8)
+		{
+			goto IL_0055;
+		}
+	}
+	{
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CamaraFinal.cs:69>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_9 = ((ObjetosEnMano_tB2C98BBB36790236297828E7F99A9FA87E8D2777_StaticFields*)il2cpp_codegen_static_fields_for(ObjetosEnMano_tB2C98BBB36790236297828E7F99A9FA87E8D2777_il2cpp_TypeInfo_var))->___mujer;
+		ObjetosEnMano_activar_elemento_m99AB890ACC5922CB819B11AEFC89DE07D83B28B0(L_9, _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709, NULL);
+	}
+
+IL_0055:
+	{
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CamaraFinal.cs:70>
 		return;
 	}
 }
@@ -24113,17 +24336,45 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CamaraFinal_activar_pantalla_negra_m737C
 	static bool s_Il2CppMethodInitialized;
 	if (!s_Il2CppMethodInitialized)
 	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UI_Canvas_tEB3C7E108E5F929787239E888228726F64FC4369_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CamaraFinal.cs:47>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CamaraFinal.cs:74>
 		UI_Canvas_tEB3C7E108E5F929787239E888228726F64FC4369* L_0 = ((UI_Canvas_tEB3C7E108E5F929787239E888228726F64FC4369_StaticFields*)il2cpp_codegen_static_fields_for(UI_Canvas_tEB3C7E108E5F929787239E888228726F64FC4369_il2cpp_TypeInfo_var))->___ui_canvas;
-		NullCheck(L_0);
-		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_1 = L_0->___pantalla_negra;
-		NullCheck(L_1);
-		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_1, (bool)1, NULL);
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CamaraFinal.cs:48>
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_1;
+		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_002f;
+		}
+	}
+	{
+		UI_Canvas_tEB3C7E108E5F929787239E888228726F64FC4369* L_2 = ((UI_Canvas_tEB3C7E108E5F929787239E888228726F64FC4369_StaticFields*)il2cpp_codegen_static_fields_for(UI_Canvas_tEB3C7E108E5F929787239E888228726F64FC4369_il2cpp_TypeInfo_var))->___ui_canvas;
+		NullCheck(L_2);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_3 = L_2->___pantalla_negra;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_4;
+		L_4 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_3, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_4)
+		{
+			goto IL_002f;
+		}
+	}
+	{
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CamaraFinal.cs:75>
+		UI_Canvas_tEB3C7E108E5F929787239E888228726F64FC4369* L_5 = ((UI_Canvas_tEB3C7E108E5F929787239E888228726F64FC4369_StaticFields*)il2cpp_codegen_static_fields_for(UI_Canvas_tEB3C7E108E5F929787239E888228726F64FC4369_il2cpp_TypeInfo_var))->___ui_canvas;
+		NullCheck(L_5);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_6 = L_5->___pantalla_negra;
+		NullCheck(L_6);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_6, (bool)1, NULL);
+	}
+
+IL_002f:
+	{
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CamaraFinal.cs:76>
 		return;
 	}
 }
@@ -24134,30 +24385,78 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CamaraFinal_cambiar_de_escena_m8B1612D77
 	if (!s_Il2CppMethodInitialized)
 	{
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MasterAudio_t386A3B5779ECA59929AA170F6649E76FBB0EE558_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SimpleCamController_tB2281EBEBA454DE18B56279B81DEC1E05ECDBDA7_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CamaraFinal.cs:52>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CamaraFinal.cs:80>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = __this->___completeGameObject;
-		NullCheck(L_0);
-		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_0, (bool)1, NULL);
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CamaraFinal.cs:53>
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_1;
+		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_001a;
+		}
+	}
+	{
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CamaraFinal.cs:81>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_2 = __this->___completeGameObject;
+		NullCheck(L_2);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_2, (bool)1, NULL);
+	}
+
+IL_001a:
+	{
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CamaraFinal.cs:83>
+		il2cpp_codegen_runtime_class_init_inline(MasterAudio_t386A3B5779ECA59929AA170F6649E76FBB0EE558_il2cpp_TypeInfo_var);
+		MasterAudio_t386A3B5779ECA59929AA170F6649E76FBB0EE558* L_3;
+		L_3 = MasterAudio_get_SafeInstance_m032232A242182E424132E6CB8C80BA00D9CC091A(NULL);
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_4;
+		L_4 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_3, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_4)
+		{
+			goto IL_002c;
+		}
+	}
+	{
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CamaraFinal.cs:84>
 		il2cpp_codegen_runtime_class_init_inline(MasterAudio_t386A3B5779ECA59929AA170F6649E76FBB0EE558_il2cpp_TypeInfo_var);
 		MasterAudio_StopEverything_mD780BB390B9F63F90428C0BF782E876119765966(NULL);
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CamaraFinal.cs:54>
-		SimpleCamController_tB2281EBEBA454DE18B56279B81DEC1E05ECDBDA7* L_1 = ((SimpleCamController_tB2281EBEBA454DE18B56279B81DEC1E05ECDBDA7_StaticFields*)il2cpp_codegen_static_fields_for(SimpleCamController_tB2281EBEBA454DE18B56279B81DEC1E05ECDBDA7_il2cpp_TypeInfo_var))->___instance;
-		NullCheck(L_1);
-		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_2;
-		L_2 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_1, NULL);
-		NullCheck(L_2);
-		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_2, (bool)0, NULL);
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CamaraFinal.cs:55>
-		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_3;
-		L_3 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
-		NullCheck(L_3);
-		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_3, (bool)0, NULL);
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CamaraFinal.cs:56>
+	}
+
+IL_002c:
+	{
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CamaraFinal.cs:86>
+		SimpleCamController_tB2281EBEBA454DE18B56279B81DEC1E05ECDBDA7* L_5 = ((SimpleCamController_tB2281EBEBA454DE18B56279B81DEC1E05ECDBDA7_StaticFields*)il2cpp_codegen_static_fields_for(SimpleCamController_tB2281EBEBA454DE18B56279B81DEC1E05ECDBDA7_il2cpp_TypeInfo_var))->___instance;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_6;
+		L_6 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_5, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_6)
+		{
+			goto IL_0049;
+		}
+	}
+	{
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CamaraFinal.cs:87>
+		SimpleCamController_tB2281EBEBA454DE18B56279B81DEC1E05ECDBDA7* L_7 = ((SimpleCamController_tB2281EBEBA454DE18B56279B81DEC1E05ECDBDA7_StaticFields*)il2cpp_codegen_static_fields_for(SimpleCamController_tB2281EBEBA454DE18B56279B81DEC1E05ECDBDA7_il2cpp_TypeInfo_var))->___instance;
+		NullCheck(L_7);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_8;
+		L_8 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_7, NULL);
+		NullCheck(L_8);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_8, (bool)0, NULL);
+	}
+
+IL_0049:
+	{
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CamaraFinal.cs:89>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_9;
+		L_9 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
+		NullCheck(L_9);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_9, (bool)0, NULL);
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CamaraFinal.cs:90>
 		return;
 	}
 }
@@ -28109,7 +28408,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CursorHit__ctor_mEB957370FE8ABAB25DC7DAA
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t CustomAmbientAudio_get_state_mB957EB13CC3EB3C350F57643C931DDC81AA01720 (CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:36>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:35>
 		int32_t L_0 = __this->____state;
 		return L_0;
 	}
@@ -28118,10 +28417,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t CustomAmbientAudio_get_state_mB957EB1
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomAmbientAudio_set_state_m7B39F8BAA5917F21C14986939BB19DBC092111A8 (CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:40>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:36>
 		int32_t L_0 = ___0_value;
 		__this->____state = L_0;
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:41>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:36>
 		return;
 	}
 }
@@ -28135,7 +28434,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool CustomAmbientAudio_get_HasActiveZone_m72
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:48>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:41>
 		int32_t L_0 = __this->___manualZoneCount;
 		if ((((int32_t)L_0) > ((int32_t)0)))
 		{
@@ -28165,7 +28464,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool CustomAmbientAudio_get_HasPlayingSoundHa
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:56>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:48>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:49>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:50>
 		PlaySoundResult_tC80DDE04F4A72B80791A0E79DB78708E1160BF96* L_0 = __this->___currentSound;
 		if (!L_0)
 		{
@@ -28202,6 +28503,53 @@ IL_002c:
 	}
 }
 // Method Definition Index: 17991
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool CustomAmbientAudio_get_IsSoundGroupPlaying_m3CE76BE63CD4780A0685221A12B8BAECC3CAC099 (CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MasterAudio_t386A3B5779ECA59929AA170F6649E76FBB0EE558_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:58>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:59>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:60>
+		String_t* L_0 = __this->___ambient_sound_name;
+		bool L_1;
+		L_1 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_0, NULL);
+		if (L_1)
+		{
+			goto IL_0026;
+		}
+	}
+	{
+		il2cpp_codegen_runtime_class_init_inline(MasterAudio_t386A3B5779ECA59929AA170F6649E76FBB0EE558_il2cpp_TypeInfo_var);
+		MasterAudio_t386A3B5779ECA59929AA170F6649E76FBB0EE558* L_2;
+		L_2 = MasterAudio_get_SafeInstance_m032232A242182E424132E6CB8C80BA00D9CC091A(NULL);
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_3;
+		L_3 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_2, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_3)
+		{
+			goto IL_0026;
+		}
+	}
+	{
+		String_t* L_4 = __this->___ambient_sound_name;
+		il2cpp_codegen_runtime_class_init_inline(MasterAudio_t386A3B5779ECA59929AA170F6649E76FBB0EE558_il2cpp_TypeInfo_var);
+		bool L_5;
+		L_5 = MasterAudio_IsSoundGroupPlaying_m8BEDC3531DF67FC710C0139A127BD3C21F1CE4DB(L_4, NULL);
+		return L_5;
+	}
+
+IL_0026:
+	{
+		return (bool)0;
+	}
+}
+// Method Definition Index: 17992
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomAmbientAudio_Start_m628C6B3BDD1C7BBFBBBD1BEF2E86FA44E65FF52A (CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -28210,6 +28558,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomAmbientAudio_Start_m628C6B3BDD1C7B
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Component_GetComponent_TisRigidbody_t268697F5A994213ED97393309870968BC1C7393C_m4B5CAD64B52D153BEA96432633CA9A45FA523DD8_RuntimeMethod_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Component_GetComponentsInChildren_TisCustomAmbientAudioZone_t4DA02DA3D8C22C62000A961C05DF4977D843A8AB_m2CE14BFE3A4B380F0E3B520E9A8D8D2FDBC1426C_RuntimeMethod_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Component_GetComponents_TisBoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23_m2611ACE5D41009D47209D1E7C586702922A8A526_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
 	BoxColliderU5BU5D_t480DB1FE94F3AF43170D4B8704490BF6CB1F9370* V_0 = NULL;
@@ -28217,23 +28566,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomAmbientAudio_Start_m628C6B3BDD1C7B
 	int32_t V_2 = 0;
 	int32_t V_3 = 0;
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:62>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:66>
 		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_0;
 		L_0 = Component_GetComponent_TisRigidbody_t268697F5A994213ED97393309870968BC1C7393C_m4B5CAD64B52D153BEA96432633CA9A45FA523DD8(__this, Component_GetComponent_TisRigidbody_t268697F5A994213ED97393309870968BC1C7393C_m4B5CAD64B52D153BEA96432633CA9A45FA523DD8_RuntimeMethod_var);
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:67>
 		NullCheck(L_0);
 		Rigidbody_set_isKinematic_m6C3FD3EA358DADA3B191F2449CF1C4F8B22695ED(L_0, (bool)1, NULL);
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:63>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:69>
 		BoxColliderU5BU5D_t480DB1FE94F3AF43170D4B8704490BF6CB1F9370* L_1;
 		L_1 = Component_GetComponents_TisBoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23_m2611ACE5D41009D47209D1E7C586702922A8A526(__this, Component_GetComponents_TisBoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23_m2611ACE5D41009D47209D1E7C586702922A8A526_RuntimeMethod_var);
 		V_0 = L_1;
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:64>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:70>
 		V_2 = 0;
 		goto IL_0024;
 	}
 
 IL_0017:
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:66>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:72>
 		BoxColliderU5BU5D_t480DB1FE94F3AF43170D4B8704490BF6CB1F9370* L_2 = V_0;
 		int32_t L_3 = V_2;
 		NullCheck(L_2);
@@ -28241,14 +28591,14 @@ IL_0017:
 		BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* L_5 = (L_2)->GetAt(static_cast<il2cpp_array_size_t>(L_4));
 		NullCheck(L_5);
 		Collider_set_isTrigger_mFCD22F3EB5E28C97863956AB725D53F7F4B7CA78(L_5, (bool)1, NULL);
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:64>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:70>
 		int32_t L_6 = V_2;
 		V_2 = ((int32_t)il2cpp_codegen_add(L_6, 1));
 	}
 
 IL_0024:
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:64>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:70>
 		int32_t L_7 = V_2;
 		BoxColliderU5BU5D_t480DB1FE94F3AF43170D4B8704490BF6CB1F9370* L_8 = V_0;
 		NullCheck(L_8);
@@ -28258,287 +28608,507 @@ IL_0024:
 		}
 	}
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:69>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:75>
 		CustomAmbientAudio_set_state_m7B39F8BAA5917F21C14986939BB19DBC092111A8_inline(__this, 0, NULL);
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:70>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:77>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:78>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_9;
 		L_9 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
 		NullCheck(L_9);
 		CustomAmbientAudioZoneU5BU5D_tCC851B7B369BA049380315C2AD0991E628A11C04* L_10;
 		L_10 = Component_GetComponentsInChildren_TisCustomAmbientAudioZone_t4DA02DA3D8C22C62000A961C05DF4977D843A8AB_m2CE14BFE3A4B380F0E3B520E9A8D8D2FDBC1426C(L_9, (bool)1, Component_GetComponentsInChildren_TisCustomAmbientAudioZone_t4DA02DA3D8C22C62000A961C05DF4977D843A8AB_m2CE14BFE3A4B380F0E3B520E9A8D8D2FDBC1426C_RuntimeMethod_var);
 		V_1 = L_10;
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:71>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:80>
 		V_3 = 0;
-		goto IL_004f;
+		goto IL_005a;
 	}
 
 IL_0042:
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:73>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:82>
 		CustomAmbientAudioZoneU5BU5D_tCC851B7B369BA049380315C2AD0991E628A11C04* L_11 = V_1;
 		int32_t L_12 = V_3;
 		NullCheck(L_11);
 		int32_t L_13 = L_12;
 		CustomAmbientAudioZone_t4DA02DA3D8C22C62000A961C05DF4977D843A8AB* L_14 = (L_11)->GetAt(static_cast<il2cpp_array_size_t>(L_13));
-		NullCheck(L_14);
-		L_14->___main = __this;
-		Il2CppCodeGenWriteBarrier((void**)(&L_14->___main), (void*)__this);
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:71>
-		int32_t L_15 = V_3;
-		V_3 = ((int32_t)il2cpp_codegen_add(L_15, 1));
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_15;
+		L_15 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_14, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_15)
+		{
+			goto IL_0056;
+		}
+	}
+	{
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:84>
+		CustomAmbientAudioZoneU5BU5D_tCC851B7B369BA049380315C2AD0991E628A11C04* L_16 = V_1;
+		int32_t L_17 = V_3;
+		NullCheck(L_16);
+		int32_t L_18 = L_17;
+		CustomAmbientAudioZone_t4DA02DA3D8C22C62000A961C05DF4977D843A8AB* L_19 = (L_16)->GetAt(static_cast<il2cpp_array_size_t>(L_18));
+		NullCheck(L_19);
+		L_19->___main = __this;
+		Il2CppCodeGenWriteBarrier((void**)(&L_19->___main), (void*)__this);
 	}
 
-IL_004f:
+IL_0056:
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:71>
-		int32_t L_16 = V_3;
-		CustomAmbientAudioZoneU5BU5D_tCC851B7B369BA049380315C2AD0991E628A11C04* L_17 = V_1;
-		NullCheck(L_17);
-		if ((((int32_t)L_16) < ((int32_t)((int32_t)(((RuntimeArray*)L_17)->max_length)))))
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:80>
+		int32_t L_20 = V_3;
+		V_3 = ((int32_t)il2cpp_codegen_add(L_20, 1));
+	}
+
+IL_005a:
+	{
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:80>
+		int32_t L_21 = V_3;
+		CustomAmbientAudioZoneU5BU5D_tCC851B7B369BA049380315C2AD0991E628A11C04* L_22 = V_1;
+		NullCheck(L_22);
+		if ((((int32_t)L_21) < ((int32_t)((int32_t)(((RuntimeArray*)L_22)->max_length)))))
 		{
 			goto IL_0042;
 		}
 	}
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:75>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:87>
 		return;
 	}
 }
-// Method Definition Index: 17992
+// Method Definition Index: 17993
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomAmbientAudio_Update_m76B34410EBB4216930613C4260AFE2D2A11AE190 (CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:91>
+		bool L_0;
+		L_0 = CustomAmbientAudio_get_HasActiveZone_m721BADB5C7ED1915F7C77625CFE2EF4070EF6E2E(__this, NULL);
+		if (L_0)
+		{
+			goto IL_0009;
+		}
+	}
+	{
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:93>
+		return;
+	}
+
+IL_0009:
+	{
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:96>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:97>
+		int32_t L_1;
+		L_1 = CustomAmbientAudio_get_state_mB957EB13CC3EB3C350F57643C931DDC81AA01720_inline(__this, NULL);
+		if ((((int32_t)L_1) == ((int32_t)1)))
+		{
+			goto IL_001b;
+		}
+	}
+	{
+		int32_t L_2;
+		L_2 = CustomAmbientAudio_get_state_mB957EB13CC3EB3C350F57643C931DDC81AA01720_inline(__this, NULL);
+		if ((!(((uint32_t)L_2) == ((uint32_t)2))))
+		{
+			goto IL_003d;
+		}
+	}
+
+IL_001b:
+	{
+		bool L_3;
+		L_3 = CustomAmbientAudio_get_HasPlayingSoundHandle_m367C02D8401C3BF249448C1D37E157CAF0CA9266(__this, NULL);
+		if (L_3)
+		{
+			goto IL_003d;
+		}
+	}
+	{
+		bool L_4;
+		L_4 = CustomAmbientAudio_get_IsSoundGroupPlaying_m3CE76BE63CD4780A0685221A12B8BAECC3CAC099(__this, NULL);
+		if (L_4)
+		{
+			goto IL_003d;
+		}
+	}
+	{
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:99>
+		CustomAmbientAudio_set_state_m7B39F8BAA5917F21C14986939BB19DBC092111A8_inline(__this, 0, NULL);
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:100>
+		__this->___playbackRetryTimer = (0.0f);
+	}
+
+IL_003d:
+	{
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:103>
+		int32_t L_5;
+		L_5 = CustomAmbientAudio_get_state_mB957EB13CC3EB3C350F57643C931DDC81AA01720_inline(__this, NULL);
+		if (L_5)
+		{
+			goto IL_0075;
+		}
+	}
+	{
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:105>
+		float L_6 = __this->___playbackRetryTimer;
+		float L_7;
+		L_7 = Time_get_unscaledDeltaTime_mF057EECA857E5C0F90A3F910D26D3EE59F27C4B5(NULL);
+		__this->___playbackRetryTimer = ((float)il2cpp_codegen_subtract(L_6, L_7));
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:106>
+		float L_8 = __this->___playbackRetryTimer;
+		if ((!(((float)L_8) <= ((float)(0.0f)))))
+		{
+			goto IL_0075;
+		}
+	}
+	{
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:108>
+		__this->___playbackRetryTimer = (1.0f);
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:109>
+		CustomAmbientAudio_StartAmbient_m5C3865FE5AAB6FF57A1217BBEBA495E06889B7A5(__this, NULL);
+	}
+
+IL_0075:
+	{
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:112>
+		return;
+	}
+}
+// Method Definition Index: 17994
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomAmbientAudio_StartAmbient_m5C3865FE5AAB6FF57A1217BBEBA495E06889B7A5 (CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
 	if (!s_Il2CppMethodInitialized)
 	{
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MasterAudio_t386A3B5779ECA59929AA170F6649E76FBB0EE558_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralE8B5C3371A84C8BBD52195811842DDC26584CA4A);
 		s_Il2CppMethodInitialized = true;
 	}
-	Nullable_1_t3D746CBB6123D4569FF4DEA60BC4240F32C6FE75 V_0;
-	memset((&V_0), 0, sizeof(V_0));
-	Nullable_1_t6E154519A812D040E3016229CD7638843A2CC165 V_1;
+	CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A* V_0 = NULL;
+	Nullable_1_t3D746CBB6123D4569FF4DEA60BC4240F32C6FE75 V_1;
 	memset((&V_1), 0, sizeof(V_1));
+	Nullable_1_t6E154519A812D040E3016229CD7638843A2CC165 V_2;
+	memset((&V_2), 0, sizeof(V_2));
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:79>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:116>
+		MonoBehaviour_CancelInvoke_m268FFD58AFF64C07FD4C9B9B8B85F58BD86F3A01(__this, _stringLiteralE8B5C3371A84C8BBD52195811842DDC26584CA4A, NULL);
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:118>
 		String_t* L_0 = __this->___ambient_sound_name;
 		bool L_1;
 		L_1 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_0, NULL);
 		if (!L_1)
 		{
-			goto IL_0015;
+			goto IL_0020;
 		}
 	}
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:81>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:120>
 		CustomAmbientAudio_set_state_m7B39F8BAA5917F21C14986939BB19DBC092111A8_inline(__this, 0, NULL);
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:82>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:121>
 		return;
 	}
 
-IL_0015:
+IL_0020:
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:85>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:124>
 		bool L_2;
 		L_2 = CustomAmbientAudio_get_HasPlayingSoundHandle_m367C02D8401C3BF249448C1D37E157CAF0CA9266(__this, NULL);
-		if (L_2)
+		if (!L_2)
 		{
-			goto IL_005a;
+			goto IL_002f;
 		}
 	}
 	{
-		String_t* L_3 = __this->___ambient_sound_name;
-		il2cpp_codegen_runtime_class_init_inline(MasterAudio_t386A3B5779ECA59929AA170F6649E76FBB0EE558_il2cpp_TypeInfo_var);
-		bool L_4;
-		L_4 = MasterAudio_IsSoundGroupPlaying_m8BEDC3531DF67FC710C0139A127BD3C21F1CE4DB(L_3, NULL);
-		if (L_4)
-		{
-			goto IL_005a;
-		}
-	}
-	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:87>
-		String_t* L_5 = __this->___ambient_sound_name;
-		il2cpp_codegen_initobj((&V_0), sizeof(Nullable_1_t3D746CBB6123D4569FF4DEA60BC4240F32C6FE75));
-		Nullable_1_t3D746CBB6123D4569FF4DEA60BC4240F32C6FE75 L_6 = V_0;
-		il2cpp_codegen_initobj((&V_1), sizeof(Nullable_1_t6E154519A812D040E3016229CD7638843A2CC165));
-		Nullable_1_t6E154519A812D040E3016229CD7638843A2CC165 L_7 = V_1;
-		il2cpp_codegen_runtime_class_init_inline(MasterAudio_t386A3B5779ECA59929AA170F6649E76FBB0EE558_il2cpp_TypeInfo_var);
-		PlaySoundResult_tC80DDE04F4A72B80791A0E79DB78708E1160BF96* L_8;
-		L_8 = MasterAudio_PlaySound_m3DE63D11A011F5BF9BA43D142C626F24E22D1755(L_5, (0.0f), L_6, (0.0f), (String_t*)NULL, L_7, (bool)0, (bool)0, NULL);
-		__this->___currentSound = L_8;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___currentSound), (void*)L_8);
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:126>
+		CustomAmbientAudio_FadeIn_m370A2774543FDF300437BFE40A331BA55587070A(__this, NULL);
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:127>
+		return;
 	}
 
-IL_005a:
+IL_002f:
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:90>
-		bool L_9;
-		L_9 = CustomAmbientAudio_get_HasPlayingSoundHandle_m367C02D8401C3BF249448C1D37E157CAF0CA9266(__this, NULL);
-		if (!L_9)
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:130>
+		bool L_3;
+		L_3 = CustomAmbientAudio_get_IsSoundGroupPlaying_m3CE76BE63CD4780A0685221A12B8BAECC3CAC099(__this, NULL);
+		if (!L_3)
 		{
-			goto IL_0069;
+			goto IL_0067;
 		}
 	}
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:92>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:132>
+		CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A* L_4;
+		L_4 = CustomAmbientAudio_FindPlayingManagerForSoundGroup_m23E0CE0518FB4D3439E8AB591AAC9708B87BC48A(__this, NULL);
+		V_0 = L_4;
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:133>
+		CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A* L_5 = V_0;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_6;
+		L_6 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_5, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_6)
+		{
+			goto IL_005f;
+		}
+	}
+	{
+		CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A* L_7 = V_0;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_8;
+		L_8 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_7, __this, NULL);
+		if (!L_8)
+		{
+			goto IL_005f;
+		}
+	}
+	{
+		CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A* L_9 = V_0;
+		NullCheck(L_9);
+		int32_t L_10;
+		L_10 = CustomAmbientAudio_get_state_mB957EB13CC3EB3C350F57643C931DDC81AA01720_inline(L_9, NULL);
+		if ((!(((uint32_t)L_10) == ((uint32_t)3))))
+		{
+			goto IL_005f;
+		}
+	}
+	{
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:135>
+		CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A* L_11 = V_0;
+		NullCheck(L_11);
+		CustomAmbientAudio_FadeIn_m370A2774543FDF300437BFE40A331BA55587070A(L_11, NULL);
+	}
+
+IL_005f:
+	{
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:138>
+		CustomAmbientAudio_set_state_m7B39F8BAA5917F21C14986939BB19DBC092111A8_inline(__this, 2, NULL);
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:139>
+		return;
+	}
+
+IL_0067:
+	{
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:142>
+		il2cpp_codegen_runtime_class_init_inline(MasterAudio_t386A3B5779ECA59929AA170F6649E76FBB0EE558_il2cpp_TypeInfo_var);
+		MasterAudio_t386A3B5779ECA59929AA170F6649E76FBB0EE558* L_12;
+		L_12 = MasterAudio_get_SafeInstance_m032232A242182E424132E6CB8C80BA00D9CC091A(NULL);
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_13;
+		L_13 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_12, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_13)
+		{
+			goto IL_0087;
+		}
+	}
+	{
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:144>
+		CustomAmbientAudio_set_state_m7B39F8BAA5917F21C14986939BB19DBC092111A8_inline(__this, 0, NULL);
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:145>
+		__this->___playbackRetryTimer = (0.25f);
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:146>
+		return;
+	}
+
+IL_0087:
+	{
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:149>
+		String_t* L_14 = __this->___ambient_sound_name;
+		il2cpp_codegen_initobj((&V_1), sizeof(Nullable_1_t3D746CBB6123D4569FF4DEA60BC4240F32C6FE75));
+		Nullable_1_t3D746CBB6123D4569FF4DEA60BC4240F32C6FE75 L_15 = V_1;
+		il2cpp_codegen_initobj((&V_2), sizeof(Nullable_1_t6E154519A812D040E3016229CD7638843A2CC165));
+		Nullable_1_t6E154519A812D040E3016229CD7638843A2CC165 L_16 = V_2;
+		il2cpp_codegen_runtime_class_init_inline(MasterAudio_t386A3B5779ECA59929AA170F6649E76FBB0EE558_il2cpp_TypeInfo_var);
+		PlaySoundResult_tC80DDE04F4A72B80791A0E79DB78708E1160BF96* L_17;
+		L_17 = MasterAudio_PlaySound_m3DE63D11A011F5BF9BA43D142C626F24E22D1755(L_14, (0.0f), L_15, (0.0f), (String_t*)NULL, L_16, (bool)0, (bool)0, NULL);
+		__this->___currentSound = L_17;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___currentSound), (void*)L_17);
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:151>
+		bool L_18;
+		L_18 = CustomAmbientAudio_get_HasPlayingSoundHandle_m367C02D8401C3BF249448C1D37E157CAF0CA9266(__this, NULL);
+		if (!L_18)
+		{
+			goto IL_00c6;
+		}
+	}
+	{
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:153>
 		CustomAmbientAudio_FadeIn_m370A2774543FDF300437BFE40A331BA55587070A(__this, NULL);
 		return;
 	}
 
-IL_0069:
+IL_00c6:
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:94>
-		String_t* L_10 = __this->___ambient_sound_name;
-		il2cpp_codegen_runtime_class_init_inline(MasterAudio_t386A3B5779ECA59929AA170F6649E76FBB0EE558_il2cpp_TypeInfo_var);
-		bool L_11;
-		L_11 = MasterAudio_IsSoundGroupPlaying_m8BEDC3531DF67FC710C0139A127BD3C21F1CE4DB(L_10, NULL);
-		if (!L_11)
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:155>
+		bool L_19;
+		L_19 = CustomAmbientAudio_get_IsSoundGroupPlaying_m3CE76BE63CD4780A0685221A12B8BAECC3CAC099(__this, NULL);
+		if (!L_19)
 		{
-			goto IL_007e;
+			goto IL_00d6;
 		}
 	}
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:98>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:157>
 		CustomAmbientAudio_set_state_m7B39F8BAA5917F21C14986939BB19DBC092111A8_inline(__this, 2, NULL);
 		return;
 	}
 
-IL_007e:
+IL_00d6:
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:102>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:161>
 		CustomAmbientAudio_set_state_m7B39F8BAA5917F21C14986939BB19DBC092111A8_inline(__this, 0, NULL);
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:104>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:162>
+		__this->___playbackRetryTimer = (1.0f);
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:164>
 		return;
 	}
 }
-// Method Definition Index: 17993
+// Method Definition Index: 17995
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomAmbientAudio_FadeIn_m370A2774543FDF300437BFE40A331BA55587070A (CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
 	if (!s_Il2CppMethodInitialized)
 	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MasterAudio_t386A3B5779ECA59929AA170F6649E76FBB0EE558_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral93AFA06AE869A9EC66CFFD9425318AA37F0AD85C);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralE8B5C3371A84C8BBD52195811842DDC26584CA4A);
 		s_Il2CppMethodInitialized = true;
 	}
 	float V_0 = 0.0f;
+	float V_1 = 0.0f;
 	CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A* G_B3_0 = NULL;
 	CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A* G_B2_0 = NULL;
 	int32_t G_B4_0 = 0;
 	CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A* G_B4_1 = NULL;
 	float G_B8_0 = 0.0f;
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:108>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:168>
+		MonoBehaviour_CancelInvoke_m268FFD58AFF64C07FD4C9B9B8B85F58BD86F3A01(__this, _stringLiteralE8B5C3371A84C8BBD52195811842DDC26584CA4A, NULL);
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:169>
+		MonoBehaviour_CancelInvoke_m268FFD58AFF64C07FD4C9B9B8B85F58BD86F3A01(__this, _stringLiteral93AFA06AE869A9EC66CFFD9425318AA37F0AD85C, NULL);
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:171>
 		bool L_0;
 		L_0 = CustomAmbientAudio_get_HasPlayingSoundHandle_m367C02D8401C3BF249448C1D37E157CAF0CA9266(__this, NULL);
 		if (L_0)
 		{
-			goto IL_0020;
+			goto IL_0031;
 		}
 	}
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:110>
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:111>
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:112>
-		String_t* L_1 = __this->___ambient_sound_name;
-		il2cpp_codegen_runtime_class_init_inline(MasterAudio_t386A3B5779ECA59929AA170F6649E76FBB0EE558_il2cpp_TypeInfo_var);
-		bool L_2;
-		L_2 = MasterAudio_IsSoundGroupPlaying_m8BEDC3531DF67FC710C0139A127BD3C21F1CE4DB(L_1, NULL);
-		if (L_2)
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:173>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:174>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:175>
+		bool L_1;
+		L_1 = CustomAmbientAudio_get_IsSoundGroupPlaying_m3CE76BE63CD4780A0685221A12B8BAECC3CAC099(__this, NULL);
+		if (L_1)
 		{
 			G_B3_0 = __this;
-			goto IL_0019;
+			goto IL_002a;
 		}
 		G_B2_0 = __this;
 	}
 	{
 		G_B4_0 = 0;
 		G_B4_1 = G_B2_0;
-		goto IL_001a;
+		goto IL_002b;
 	}
 
-IL_0019:
+IL_002a:
 	{
 		G_B4_0 = 2;
 		G_B4_1 = G_B3_0;
 	}
 
-IL_001a:
+IL_002b:
 	{
 		NullCheck(G_B4_1);
 		CustomAmbientAudio_set_state_m7B39F8BAA5917F21C14986939BB19DBC092111A8_inline(G_B4_1, G_B4_0, NULL);
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:113>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:176>
 		return;
 	}
 
-IL_0020:
+IL_0031:
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:116>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:179>
 		CustomAmbientAudio_set_state_m7B39F8BAA5917F21C14986939BB19DBC092111A8_inline(__this, 1, NULL);
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:117>
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:118>
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:119>
-		PlaySoundResult_tC80DDE04F4A72B80791A0E79DB78708E1160BF96* L_3 = __this->___currentSound;
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:181>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:182>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:183>
+		PlaySoundResult_tC80DDE04F4A72B80791A0E79DB78708E1160BF96* L_2 = __this->___currentSound;
+		NullCheck(L_2);
+		SoundGroupVariation_tD53F3B1B9896DEF7C90FA02CC56EC7324AC27216* L_3;
+		L_3 = PlaySoundResult_get_ActingVariation_m1DE367A54B194ABD7A367AA0302E32518FC5FBC0_inline(L_2, NULL);
 		NullCheck(L_3);
-		SoundGroupVariation_tD53F3B1B9896DEF7C90FA02CC56EC7324AC27216* L_4;
-		L_4 = PlaySoundResult_get_ActingVariation_m1DE367A54B194ABD7A367AA0302E32518FC5FBC0_inline(L_3, NULL);
-		NullCheck(L_4);
-		MasterAudioGroup_t5B17A4AB9FB367386123107B3E9C55D1D0263F1B* L_5;
-		L_5 = SoundGroupVariation_get_ParentGroup_mD7F1A922CCF0E44AF787FCF3F132795E36039CCD(L_4, NULL);
+		MasterAudioGroup_t5B17A4AB9FB367386123107B3E9C55D1D0263F1B* L_4;
+		L_4 = SoundGroupVariation_get_ParentGroup_mD7F1A922CCF0E44AF787FCF3F132795E36039CCD(L_3, NULL);
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_6;
-		L_6 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_5, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (L_6)
+		bool L_5;
+		L_5 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_4, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (L_5)
 		{
-			goto IL_0046;
+			goto IL_0057;
 		}
 	}
 	{
 		G_B8_0 = (1.0f);
-		goto IL_005b;
+		goto IL_006c;
 	}
 
-IL_0046:
+IL_0057:
 	{
-		PlaySoundResult_tC80DDE04F4A72B80791A0E79DB78708E1160BF96* L_7 = __this->___currentSound;
+		PlaySoundResult_tC80DDE04F4A72B80791A0E79DB78708E1160BF96* L_6 = __this->___currentSound;
+		NullCheck(L_6);
+		SoundGroupVariation_tD53F3B1B9896DEF7C90FA02CC56EC7324AC27216* L_7;
+		L_7 = PlaySoundResult_get_ActingVariation_m1DE367A54B194ABD7A367AA0302E32518FC5FBC0_inline(L_6, NULL);
 		NullCheck(L_7);
-		SoundGroupVariation_tD53F3B1B9896DEF7C90FA02CC56EC7324AC27216* L_8;
-		L_8 = PlaySoundResult_get_ActingVariation_m1DE367A54B194ABD7A367AA0302E32518FC5FBC0_inline(L_7, NULL);
+		MasterAudioGroup_t5B17A4AB9FB367386123107B3E9C55D1D0263F1B* L_8;
+		L_8 = SoundGroupVariation_get_ParentGroup_mD7F1A922CCF0E44AF787FCF3F132795E36039CCD(L_7, NULL);
 		NullCheck(L_8);
-		MasterAudioGroup_t5B17A4AB9FB367386123107B3E9C55D1D0263F1B* L_9;
-		L_9 = SoundGroupVariation_get_ParentGroup_mD7F1A922CCF0E44AF787FCF3F132795E36039CCD(L_8, NULL);
-		NullCheck(L_9);
-		float L_10;
-		L_10 = MasterAudioGroup_get_OriginalVolume_m39830EA1F72061A84D3B92EC0933C0F65F6332FD_inline(L_9, NULL);
-		G_B8_0 = L_10;
+		float L_9;
+		L_9 = MasterAudioGroup_get_OriginalVolume_m39830EA1F72061A84D3B92EC0933C0F65F6332FD_inline(L_8, NULL);
+		G_B8_0 = L_9;
 	}
 
-IL_005b:
+IL_006c:
 	{
 		V_0 = G_B8_0;
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:120>
-		PlaySoundResult_tC80DDE04F4A72B80791A0E79DB78708E1160BF96* L_11 = __this->___currentSound;
-		NullCheck(L_11);
-		SoundGroupVariation_tD53F3B1B9896DEF7C90FA02CC56EC7324AC27216* L_12;
-		L_12 = PlaySoundResult_get_ActingVariation_m1DE367A54B194ABD7A367AA0302E32518FC5FBC0_inline(L_11, NULL);
-		float L_13 = V_0;
-		float L_14 = __this->___fadeInTime;
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:185>
+		float L_10 = __this->___fadeInTime;
+		float L_11;
+		L_11 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline((0.0f), L_10, NULL);
+		V_1 = L_11;
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:186>
+		PlaySoundResult_tC80DDE04F4A72B80791A0E79DB78708E1160BF96* L_12 = __this->___currentSound;
 		NullCheck(L_12);
-		SoundGroupVariation_FadeToVolume_mD262DC52A556396BC519AF85078FF2B8441ECC90(L_12, L_13, L_14, NULL);
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:121>
-		MonoBehaviour_CancelInvoke_m268FFD58AFF64C07FD4C9B9B8B85F58BD86F3A01(__this, _stringLiteral93AFA06AE869A9EC66CFFD9425318AA37F0AD85C, NULL);
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:122>
-		float L_15 = __this->___fadeInTime;
-		MonoBehaviour_Invoke_mF724350C59362B0F1BFE26383209A274A29A63FB(__this, _stringLiteral93AFA06AE869A9EC66CFFD9425318AA37F0AD85C, L_15, NULL);
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:123>
+		SoundGroupVariation_tD53F3B1B9896DEF7C90FA02CC56EC7324AC27216* L_13;
+		L_13 = PlaySoundResult_get_ActingVariation_m1DE367A54B194ABD7A367AA0302E32518FC5FBC0_inline(L_12, NULL);
+		float L_14 = V_0;
+		float L_15 = V_1;
+		NullCheck(L_13);
+		SoundGroupVariation_FadeToVolume_mD262DC52A556396BC519AF85078FF2B8441ECC90(L_13, L_14, L_15, NULL);
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:188>
+		float L_16 = V_1;
+		if ((!(((float)L_16) <= ((float)(0.0f)))))
+		{
+			goto IL_009f;
+		}
+	}
+	{
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:190>
+		CustomAmbientAudio_OnFadeInFinished_m7FA562AF7488F2D1AEE344FADACBC0CF73CEE5F8(__this, NULL);
+		return;
+	}
+
+IL_009f:
+	{
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:194>
+		float L_17 = V_1;
+		MonoBehaviour_Invoke_mF724350C59362B0F1BFE26383209A274A29A63FB(__this, _stringLiteral93AFA06AE869A9EC66CFFD9425318AA37F0AD85C, L_17, NULL);
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:196>
 		return;
 	}
 }
-// Method Definition Index: 17994
+// Method Definition Index: 17996
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomAmbientAudio_OnFadeInFinished_m7FA562AF7488F2D1AEE344FADACBC0CF73CEE5F8 (CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:127>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:200>
 		int32_t L_0;
 		L_0 = CustomAmbientAudio_get_state_mB957EB13CC3EB3C350F57643C931DDC81AA01720_inline(__this, NULL);
 		if ((!(((uint32_t)L_0) == ((uint32_t)1))))
@@ -28547,131 +29117,203 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomAmbientAudio_OnFadeInFinished_m7FA
 		}
 	}
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:129>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:202>
 		CustomAmbientAudio_set_state_m7B39F8BAA5917F21C14986939BB19DBC092111A8_inline(__this, 2, NULL);
 	}
 
 IL_0010:
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:131>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:204>
 		return;
 	}
 }
-// Method Definition Index: 17995
+// Method Definition Index: 17997
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomAmbientAudio_FadeOut_m7ECC2FB105A47A95E8DB2685AA8AA5E838786F34 (CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
 	if (!s_Il2CppMethodInitialized)
 	{
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MasterAudio_t386A3B5779ECA59929AA170F6649E76FBB0EE558_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral93AFA06AE869A9EC66CFFD9425318AA37F0AD85C);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralE8B5C3371A84C8BBD52195811842DDC26584CA4A);
 		s_Il2CppMethodInitialized = true;
 	}
+	float V_0 = 0.0f;
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:135>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:208>
 		MonoBehaviour_CancelInvoke_m268FFD58AFF64C07FD4C9B9B8B85F58BD86F3A01(__this, _stringLiteral93AFA06AE869A9EC66CFFD9425318AA37F0AD85C, NULL);
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:136>
-		CustomAmbientAudio_set_state_m7B39F8BAA5917F21C14986939BB19DBC092111A8_inline(__this, 3, NULL);
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:138>
-		String_t* L_0 = __this->___ambient_sound_name;
-		bool L_1;
-		L_1 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_0, NULL);
-		if (L_1)
-		{
-			goto IL_0027;
-		}
-	}
-	{
-		bool L_2;
-		L_2 = CustomAmbientAudio_HasOtherActiveManagerForSameSoundGroup_m0E19E07C80018D02C65326F2DE1D43576C45B8AE(__this, NULL);
-		if (!L_2)
-		{
-			goto IL_002f;
-		}
-	}
-
-IL_0027:
-	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:140>
-		CustomAmbientAudio_set_state_m7B39F8BAA5917F21C14986939BB19DBC092111A8_inline(__this, 0, NULL);
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:141>
-		return;
-	}
-
-IL_002f:
-	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:144>
-		bool L_3;
-		L_3 = CustomAmbientAudio_get_HasPlayingSoundHandle_m367C02D8401C3BF249448C1D37E157CAF0CA9266(__this, NULL);
-		if (!L_3)
-		{
-			goto IL_0054;
-		}
-	}
-	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:146>
-		PlaySoundResult_tC80DDE04F4A72B80791A0E79DB78708E1160BF96* L_4 = __this->___currentSound;
-		NullCheck(L_4);
-		SoundGroupVariation_tD53F3B1B9896DEF7C90FA02CC56EC7324AC27216* L_5;
-		L_5 = PlaySoundResult_get_ActingVariation_m1DE367A54B194ABD7A367AA0302E32518FC5FBC0_inline(L_4, NULL);
-		float L_6 = __this->___fadeOutTime;
-		NullCheck(L_5);
-		SoundGroupVariation_FadeToVolume_mD262DC52A556396BC519AF85078FF2B8441ECC90(L_5, (0.0f), L_6, NULL);
-		goto IL_007c;
-	}
-
-IL_0054:
-	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:148>
-		String_t* L_7 = __this->___ambient_sound_name;
-		il2cpp_codegen_runtime_class_init_inline(MasterAudio_t386A3B5779ECA59929AA170F6649E76FBB0EE558_il2cpp_TypeInfo_var);
-		bool L_8;
-		L_8 = MasterAudio_IsSoundGroupPlaying_m8BEDC3531DF67FC710C0139A127BD3C21F1CE4DB(L_7, NULL);
-		if (!L_8)
-		{
-			goto IL_0074;
-		}
-	}
-	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:152>
-		String_t* L_9 = __this->___ambient_sound_name;
-		float L_10 = __this->___fadeOutTime;
-		il2cpp_codegen_runtime_class_init_inline(MasterAudio_t386A3B5779ECA59929AA170F6649E76FBB0EE558_il2cpp_TypeInfo_var);
-		MasterAudio_FadeOutAllOfSound_m329057B1F1F301221B9AF9AF08DFCD52E3B76218(L_9, L_10, NULL);
-		goto IL_007c;
-	}
-
-IL_0074:
-	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:156>
-		CustomAmbientAudio_set_state_m7B39F8BAA5917F21C14986939BB19DBC092111A8_inline(__this, 0, NULL);
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:157>
-		return;
-	}
-
-IL_007c:
-	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:160>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:209>
 		MonoBehaviour_CancelInvoke_m268FFD58AFF64C07FD4C9B9B8B85F58BD86F3A01(__this, _stringLiteralE8B5C3371A84C8BBD52195811842DDC26584CA4A, NULL);
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:161>
-		float L_11 = __this->___fadeOutTime;
-		MonoBehaviour_Invoke_mF724350C59362B0F1BFE26383209A274A29A63FB(__this, _stringLiteralE8B5C3371A84C8BBD52195811842DDC26584CA4A, L_11, NULL);
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:162>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:211>
+		bool L_0;
+		L_0 = CustomAmbientAudio_get_HasActiveZone_m721BADB5C7ED1915F7C77625CFE2EF4070EF6E2E(__this, NULL);
+		if (!L_0)
+		{
+			goto IL_002d;
+		}
+	}
+	{
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:213>
+		bool L_1;
+		L_1 = CustomAmbientAudio_get_HasPlayingSoundHandle_m367C02D8401C3BF249448C1D37E157CAF0CA9266(__this, NULL);
+		if (!L_1)
+		{
+			goto IL_002c;
+		}
+	}
+	{
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:215>
+		CustomAmbientAudio_FadeIn_m370A2774543FDF300437BFE40A331BA55587070A(__this, NULL);
+	}
+
+IL_002c:
+	{
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:217>
+		return;
+	}
+
+IL_002d:
+	{
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:220>
+		String_t* L_2 = __this->___ambient_sound_name;
+		bool L_3;
+		L_3 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_2, NULL);
+		if (L_3)
+		{
+			goto IL_0047;
+		}
+	}
+	{
+		il2cpp_codegen_runtime_class_init_inline(MasterAudio_t386A3B5779ECA59929AA170F6649E76FBB0EE558_il2cpp_TypeInfo_var);
+		MasterAudio_t386A3B5779ECA59929AA170F6649E76FBB0EE558* L_4;
+		L_4 = MasterAudio_get_SafeInstance_m032232A242182E424132E6CB8C80BA00D9CC091A(NULL);
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_5;
+		L_5 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_4, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_5)
+		{
+			goto IL_004f;
+		}
+	}
+
+IL_0047:
+	{
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:222>
+		CustomAmbientAudio_set_state_m7B39F8BAA5917F21C14986939BB19DBC092111A8_inline(__this, 0, NULL);
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:223>
+		return;
+	}
+
+IL_004f:
+	{
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:226>
+		bool L_6;
+		L_6 = CustomAmbientAudio_HasOtherActiveManagerForSameSoundGroup_m0E19E07C80018D02C65326F2DE1D43576C45B8AE(__this, NULL);
+		if (!L_6)
+		{
+			goto IL_005f;
+		}
+	}
+	{
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:228>
+		CustomAmbientAudio_set_state_m7B39F8BAA5917F21C14986939BB19DBC092111A8_inline(__this, 0, NULL);
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:229>
+		return;
+	}
+
+IL_005f:
+	{
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:232>
+		CustomAmbientAudio_set_state_m7B39F8BAA5917F21C14986939BB19DBC092111A8_inline(__this, 3, NULL);
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:233>
+		float L_7 = __this->___fadeOutTime;
+		float L_8;
+		L_8 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline((0.0f), L_7, NULL);
+		V_0 = L_8;
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:235>
+		bool L_9;
+		L_9 = CustomAmbientAudio_get_HasPlayingSoundHandle_m367C02D8401C3BF249448C1D37E157CAF0CA9266(__this, NULL);
+		if (!L_9)
+		{
+			goto IL_0097;
+		}
+	}
+	{
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:237>
+		PlaySoundResult_tC80DDE04F4A72B80791A0E79DB78708E1160BF96* L_10 = __this->___currentSound;
+		NullCheck(L_10);
+		SoundGroupVariation_tD53F3B1B9896DEF7C90FA02CC56EC7324AC27216* L_11;
+		L_11 = PlaySoundResult_get_ActingVariation_m1DE367A54B194ABD7A367AA0302E32518FC5FBC0_inline(L_10, NULL);
+		float L_12 = V_0;
+		NullCheck(L_11);
+		SoundGroupVariation_FadeToVolume_mD262DC52A556396BC519AF85078FF2B8441ECC90(L_11, (0.0f), L_12, NULL);
+		goto IL_00b5;
+	}
+
+IL_0097:
+	{
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:239>
+		bool L_13;
+		L_13 = CustomAmbientAudio_get_IsSoundGroupPlaying_m3CE76BE63CD4780A0685221A12B8BAECC3CAC099(__this, NULL);
+		if (!L_13)
+		{
+			goto IL_00ad;
+		}
+	}
+	{
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:241>
+		String_t* L_14 = __this->___ambient_sound_name;
+		float L_15 = V_0;
+		il2cpp_codegen_runtime_class_init_inline(MasterAudio_t386A3B5779ECA59929AA170F6649E76FBB0EE558_il2cpp_TypeInfo_var);
+		MasterAudio_FadeOutAllOfSound_m329057B1F1F301221B9AF9AF08DFCD52E3B76218(L_14, L_15, NULL);
+		goto IL_00b5;
+	}
+
+IL_00ad:
+	{
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:245>
+		CustomAmbientAudio_set_state_m7B39F8BAA5917F21C14986939BB19DBC092111A8_inline(__this, 0, NULL);
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:246>
+		return;
+	}
+
+IL_00b5:
+	{
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:249>
+		float L_16 = V_0;
+		if ((!(((float)L_16) <= ((float)(0.0f)))))
+		{
+			goto IL_00c4;
+		}
+	}
+	{
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:251>
+		CustomAmbientAudio_OnFadeOutFinished_mE32A918DE5185A78CB7FF5DD12BBF25AF0FBC59C(__this, NULL);
+		return;
+	}
+
+IL_00c4:
+	{
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:255>
+		float L_17 = V_0;
+		MonoBehaviour_Invoke_mF724350C59362B0F1BFE26383209A274A29A63FB(__this, _stringLiteralE8B5C3371A84C8BBD52195811842DDC26584CA4A, L_17, NULL);
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:257>
 		return;
 	}
 }
-// Method Definition Index: 17996
+// Method Definition Index: 17998
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomAmbientAudio_OnFadeOutFinished_mE32A918DE5185A78CB7FF5DD12BBF25AF0FBC59C (CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
 	if (!s_Il2CppMethodInitialized)
 	{
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MasterAudio_t386A3B5779ECA59929AA170F6649E76FBB0EE558_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:166>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:261>
 		int32_t L_0;
 		L_0 = CustomAmbientAudio_get_state_mB957EB13CC3EB3C350F57643C931DDC81AA01720_inline(__this, NULL);
 		if ((((int32_t)L_0) == ((int32_t)3)))
@@ -28680,75 +29322,241 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomAmbientAudio_OnFadeOutFinished_mE3
 		}
 	}
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:168>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:263>
 		return;
 	}
 
 IL_000a:
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:171>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:266>
 		bool L_1;
-		L_1 = CustomAmbientAudio_HasOtherActiveManagerForSameSoundGroup_m0E19E07C80018D02C65326F2DE1D43576C45B8AE(__this, NULL);
+		L_1 = CustomAmbientAudio_get_HasActiveZone_m721BADB5C7ED1915F7C77625CFE2EF4070EF6E2E(__this, NULL);
 		if (!L_1)
 		{
-			goto IL_001a;
+			goto IL_0019;
 		}
 	}
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:173>
-		CustomAmbientAudio_set_state_m7B39F8BAA5917F21C14986939BB19DBC092111A8_inline(__this, 0, NULL);
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:174>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:268>
+		CustomAmbientAudio_FadeIn_m370A2774543FDF300437BFE40A331BA55587070A(__this, NULL);
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:269>
 		return;
 	}
 
-IL_001a:
+IL_0019:
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:177>
-		CustomAmbientAudio_set_state_m7B39F8BAA5917F21C14986939BB19DBC092111A8_inline(__this, 0, NULL);
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:178>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:272>
 		bool L_2;
-		L_2 = CustomAmbientAudio_get_HasPlayingSoundHandle_m367C02D8401C3BF249448C1D37E157CAF0CA9266(__this, NULL);
+		L_2 = CustomAmbientAudio_HasOtherActiveManagerForSameSoundGroup_m0E19E07C80018D02C65326F2DE1D43576C45B8AE(__this, NULL);
 		if (!L_2)
 		{
-			goto IL_003c;
+			goto IL_0029;
 		}
 	}
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:180>
-		PlaySoundResult_tC80DDE04F4A72B80791A0E79DB78708E1160BF96* L_3 = __this->___currentSound;
-		NullCheck(L_3);
-		SoundGroupVariation_tD53F3B1B9896DEF7C90FA02CC56EC7324AC27216* L_4;
-		L_4 = PlaySoundResult_get_ActingVariation_m1DE367A54B194ABD7A367AA0302E32518FC5FBC0_inline(L_3, NULL);
-		NullCheck(L_4);
-		SoundGroupVariation_Stop_mB6418FD4E3C447E419412FD209F28D121A1634FF(L_4, (bool)0, (bool)0, NULL);
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:274>
+		CustomAmbientAudio_set_state_m7B39F8BAA5917F21C14986939BB19DBC092111A8_inline(__this, 0, NULL);
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:275>
 		return;
 	}
 
-IL_003c:
+IL_0029:
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:182>
-		String_t* L_5 = __this->___ambient_sound_name;
-		bool L_6;
-		L_6 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_5, NULL);
-		if (L_6)
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:278>
+		CustomAmbientAudio_set_state_m7B39F8BAA5917F21C14986939BB19DBC092111A8_inline(__this, 0, NULL);
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:280>
+		il2cpp_codegen_runtime_class_init_inline(MasterAudio_t386A3B5779ECA59929AA170F6649E76FBB0EE558_il2cpp_TypeInfo_var);
+		MasterAudio_t386A3B5779ECA59929AA170F6649E76FBB0EE558* L_3;
+		L_3 = MasterAudio_get_SafeInstance_m032232A242182E424132E6CB8C80BA00D9CC091A(NULL);
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_4;
+		L_4 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_3, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_4)
 		{
-			goto IL_0054;
+			goto IL_005f;
 		}
 	}
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:184>
-		String_t* L_7 = __this->___ambient_sound_name;
-		il2cpp_codegen_runtime_class_init_inline(MasterAudio_t386A3B5779ECA59929AA170F6649E76FBB0EE558_il2cpp_TypeInfo_var);
-		MasterAudio_StopAllOfSound_m351288C2D23CFF4ECA3D4311A37F7528826F51DC(L_7, NULL);
+		bool L_5;
+		L_5 = CustomAmbientAudio_get_HasPlayingSoundHandle_m367C02D8401C3BF249448C1D37E157CAF0CA9266(__this, NULL);
+		if (!L_5)
+		{
+			goto IL_005f;
+		}
+	}
+	{
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:282>
+		PlaySoundResult_tC80DDE04F4A72B80791A0E79DB78708E1160BF96* L_6 = __this->___currentSound;
+		NullCheck(L_6);
+		SoundGroupVariation_tD53F3B1B9896DEF7C90FA02CC56EC7324AC27216* L_7;
+		L_7 = PlaySoundResult_get_ActingVariation_m1DE367A54B194ABD7A367AA0302E32518FC5FBC0_inline(L_6, NULL);
+		NullCheck(L_7);
+		SoundGroupVariation_Stop_mB6418FD4E3C447E419412FD209F28D121A1634FF(L_7, (bool)0, (bool)0, NULL);
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:283>
+		__this->___currentSound = (PlaySoundResult_tC80DDE04F4A72B80791A0E79DB78708E1160BF96*)NULL;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___currentSound), (void*)(PlaySoundResult_tC80DDE04F4A72B80791A0E79DB78708E1160BF96*)NULL);
+		return;
 	}
 
-IL_0054:
+IL_005f:
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:186>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:285>
+		il2cpp_codegen_runtime_class_init_inline(MasterAudio_t386A3B5779ECA59929AA170F6649E76FBB0EE558_il2cpp_TypeInfo_var);
+		MasterAudio_t386A3B5779ECA59929AA170F6649E76FBB0EE558* L_8;
+		L_8 = MasterAudio_get_SafeInstance_m032232A242182E424132E6CB8C80BA00D9CC091A(NULL);
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_9;
+		L_9 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_8, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_9)
+		{
+			goto IL_0084;
+		}
+	}
+	{
+		String_t* L_10 = __this->___ambient_sound_name;
+		bool L_11;
+		L_11 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_10, NULL);
+		if (L_11)
+		{
+			goto IL_0084;
+		}
+	}
+	{
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:287>
+		String_t* L_12 = __this->___ambient_sound_name;
+		il2cpp_codegen_runtime_class_init_inline(MasterAudio_t386A3B5779ECA59929AA170F6649E76FBB0EE558_il2cpp_TypeInfo_var);
+		MasterAudio_StopAllOfSound_m351288C2D23CFF4ECA3D4311A37F7528826F51DC(L_12, NULL);
+	}
+
+IL_0084:
+	{
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:289>
 		return;
 	}
 }
-// Method Definition Index: 17997
+// Method Definition Index: 17999
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A* CustomAmbientAudio_FindPlayingManagerForSoundGroup_m23E0CE0518FB4D3439E8AB591AAC9708B87BC48A (CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_FindObjectsOfType_TisCustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A_m82ABBB38C5AECA2AB2B0D7BDD1B23CB42B51F7C0_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CustomAmbientAudioU5BU5D_tDFD9BC41CE1CFC988F374318FA198BD1300B2C2F* V_0 = NULL;
+	int32_t V_1 = 0;
+	CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A* V_2 = NULL;
+	{
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:293>
+		String_t* L_0 = __this->___ambient_sound_name;
+		bool L_1;
+		L_1 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_0, NULL);
+		if (!L_1)
+		{
+			goto IL_000f;
+		}
+	}
+	{
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:295>
+		return (CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A*)NULL;
+	}
+
+IL_000f:
+	{
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:298>
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		CustomAmbientAudioU5BU5D_tDFD9BC41CE1CFC988F374318FA198BD1300B2C2F* L_2;
+		L_2 = Object_FindObjectsOfType_TisCustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A_m82ABBB38C5AECA2AB2B0D7BDD1B23CB42B51F7C0(Object_FindObjectsOfType_TisCustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A_m82ABBB38C5AECA2AB2B0D7BDD1B23CB42B51F7C0_RuntimeMethod_var);
+		V_0 = L_2;
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:299>
+		V_1 = 0;
+		goto IL_0050;
+	}
+
+IL_0019:
+	{
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:301>
+		CustomAmbientAudioU5BU5D_tDFD9BC41CE1CFC988F374318FA198BD1300B2C2F* L_3 = V_0;
+		int32_t L_4 = V_1;
+		NullCheck(L_3);
+		int32_t L_5 = L_4;
+		CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A* L_6 = (L_3)->GetAt(static_cast<il2cpp_array_size_t>(L_5));
+		V_2 = L_6;
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:302>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:303>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:304>
+		CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A* L_7 = V_2;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_8;
+		L_8 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_7, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_8)
+		{
+			goto IL_004c;
+		}
+	}
+	{
+		CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A* L_9 = V_2;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_10;
+		L_10 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_9, __this, NULL);
+		if (!L_10)
+		{
+			goto IL_004c;
+		}
+	}
+	{
+		CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A* L_11 = V_2;
+		NullCheck(L_11);
+		String_t* L_12 = L_11->___ambient_sound_name;
+		String_t* L_13 = __this->___ambient_sound_name;
+		bool L_14;
+		L_14 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_12, L_13, NULL);
+		if (!L_14)
+		{
+			goto IL_004c;
+		}
+	}
+	{
+		CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A* L_15 = V_2;
+		NullCheck(L_15);
+		bool L_16;
+		L_16 = CustomAmbientAudio_get_HasPlayingSoundHandle_m367C02D8401C3BF249448C1D37E157CAF0CA9266(L_15, NULL);
+		if (!L_16)
+		{
+			goto IL_004c;
+		}
+	}
+	{
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:306>
+		CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A* L_17 = V_2;
+		return L_17;
+	}
+
+IL_004c:
+	{
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:299>
+		int32_t L_18 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_18, 1));
+	}
+
+IL_0050:
+	{
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:299>
+		int32_t L_19 = V_1;
+		CustomAmbientAudioU5BU5D_tDFD9BC41CE1CFC988F374318FA198BD1300B2C2F* L_20 = V_0;
+		NullCheck(L_20);
+		if ((((int32_t)L_19) < ((int32_t)((int32_t)(((RuntimeArray*)L_20)->max_length)))))
+		{
+			goto IL_0019;
+		}
+	}
+	{
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:310>
+		return (CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A*)NULL;
+	}
+}
+// Method Definition Index: 18000
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool CustomAmbientAudio_HasOtherActiveManagerForSameSoundGroup_m0E19E07C80018D02C65326F2DE1D43576C45B8AE (CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -28762,7 +29570,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool CustomAmbientAudio_HasOtherActiveManager
 	int32_t V_1 = 0;
 	CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A* V_2 = NULL;
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:190>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:315>
 		String_t* L_0 = __this->___ambient_sound_name;
 		bool L_1;
 		L_1 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_0, NULL);
@@ -28772,33 +29580,33 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool CustomAmbientAudio_HasOtherActiveManager
 		}
 	}
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:192>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:317>
 		return (bool)0;
 	}
 
 IL_000f:
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:195>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:320>
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		CustomAmbientAudioU5BU5D_tDFD9BC41CE1CFC988F374318FA198BD1300B2C2F* L_2;
 		L_2 = Object_FindObjectsOfType_TisCustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A_m82ABBB38C5AECA2AB2B0D7BDD1B23CB42B51F7C0(Object_FindObjectsOfType_TisCustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A_m82ABBB38C5AECA2AB2B0D7BDD1B23CB42B51F7C0_RuntimeMethod_var);
 		V_0 = L_2;
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:196>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:321>
 		V_1 = 0;
 		goto IL_0050;
 	}
 
 IL_0019:
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:198>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:323>
 		CustomAmbientAudioU5BU5D_tDFD9BC41CE1CFC988F374318FA198BD1300B2C2F* L_3 = V_0;
 		int32_t L_4 = V_1;
 		NullCheck(L_3);
 		int32_t L_5 = L_4;
 		CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A* L_6 = (L_3)->GetAt(static_cast<il2cpp_array_size_t>(L_5));
 		V_2 = L_6;
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:199>
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:200>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:324>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:325>
 		CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A* L_7 = V_2;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_8;
@@ -28841,20 +29649,20 @@ IL_0019:
 		}
 	}
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:202>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:327>
 		return (bool)1;
 	}
 
 IL_004c:
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:196>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:321>
 		int32_t L_17 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_17, 1));
 	}
 
 IL_0050:
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:196>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:321>
 		int32_t L_18 = V_1;
 		CustomAmbientAudioU5BU5D_tDFD9BC41CE1CFC988F374318FA198BD1300B2C2F* L_19 = V_0;
 		NullCheck(L_19);
@@ -28864,11 +29672,11 @@ IL_0050:
 		}
 	}
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:206>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:331>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 17998
+// Method Definition Index: 18001
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool CustomAmbientAudio_IsPlayerCollider_mD98C9C07C35C6C5CF4623FAFC3D71BE0DF9464AD (Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76* ___0_other, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -28880,7 +29688,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool CustomAmbientAudio_IsPlayerCollider_mD98
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:211>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:336>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:337>
 		Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76* L_0 = ___0_other;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -28921,40 +29730,40 @@ IL_0025:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 17999
+// Method Definition Index: 18002
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomAmbientAudio_OnTriggerEnter_m089537B4194D160D75A97ADC2FADE46C06086F11 (CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A* __this, Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76* ___0_other, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:216>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:342>
 		Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76* L_0 = ___0_other;
 		CustomAmbientAudio_RegisterZoneContact_m5053D01556CC6EEB52F63371BD408E5FEA64ADEC(__this, L_0, __this, NULL);
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:217>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:343>
 		return;
 	}
 }
-// Method Definition Index: 18000
+// Method Definition Index: 18003
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomAmbientAudio_OnTriggerStay_mEFDD6818344A5821F2006C2720CD2EE3C335A1B2 (CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A* __this, Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76* ___0_other, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:221>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:347>
 		Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76* L_0 = ___0_other;
 		CustomAmbientAudio_RegisterZoneContact_m5053D01556CC6EEB52F63371BD408E5FEA64ADEC(__this, L_0, __this, NULL);
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:222>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:348>
 		return;
 	}
 }
-// Method Definition Index: 18001
+// Method Definition Index: 18004
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomAmbientAudio_OnTriggerExit_m5BAB10BF51D3E1917A32B86B1974CADFD80106C8 (CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A* __this, Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76* ___0_other, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:226>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:352>
 		Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76* L_0 = ___0_other;
 		CustomAmbientAudio_UnregisterZoneContact_m4B83776A378FE90E51CA37C3E0073D9DC0ED278B(__this, L_0, __this, NULL);
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:227>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:353>
 		return;
 	}
 }
-// Method Definition Index: 18002
+// Method Definition Index: 18005
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomAmbientAudio_RegisterZoneContact_m5053D01556CC6EEB52F63371BD408E5FEA64ADEC (CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A* __this, Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76* ___0_playerCollider, Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* ___1_zone, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -28971,7 +29780,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomAmbientAudio_RegisterZoneContact_m
 	int32_t V_0 = 0;
 	HashSet_1_t4A2F2B74276D0AD3ED0F873045BD61E9504ECAE2* V_1 = NULL;
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:231>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:357>
 		Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76* L_0 = ___0_playerCollider;
 		bool L_1;
 		L_1 = CustomAmbientAudio_IsPlayerCollider_mD98C9C07C35C6C5CF4623FAFC3D71BE0DF9464AD(L_0, NULL);
@@ -28993,19 +29802,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomAmbientAudio_RegisterZoneContact_m
 
 IL_0011:
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:233>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:359>
 		return;
 	}
 
 IL_0012:
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:236>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:362>
 		Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* L_4 = ___1_zone;
 		NullCheck(L_4);
 		int32_t L_5;
 		L_5 = Object_GetInstanceID_m554FF4073C9465F3835574CC084E68AAEEC6CC6A(L_4, NULL);
 		V_0 = L_5;
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:237>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:363>
 		Dictionary_2_tA2B6835E605C3F234925E10C9167AC580246DF94* L_6 = __this->___playerZoneContacts;
 		Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76* L_7 = ___0_playerCollider;
 		NullCheck(L_6);
@@ -29017,11 +29826,11 @@ IL_0012:
 		}
 	}
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:239>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:365>
 		HashSet_1_t4A2F2B74276D0AD3ED0F873045BD61E9504ECAE2* L_9 = (HashSet_1_t4A2F2B74276D0AD3ED0F873045BD61E9504ECAE2*)il2cpp_codegen_object_new(HashSet_1_t4A2F2B74276D0AD3ED0F873045BD61E9504ECAE2_il2cpp_TypeInfo_var);
 		HashSet_1__ctor_m90EA29D74B137C5317CDC485AA1D799F0B6726FF(L_9, HashSet_1__ctor_m90EA29D74B137C5317CDC485AA1D799F0B6726FF_RuntimeMethod_var);
 		V_1 = L_9;
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:240>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:366>
 		Dictionary_2_tA2B6835E605C3F234925E10C9167AC580246DF94* L_10 = __this->___playerZoneContacts;
 		Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76* L_11 = ___0_playerCollider;
 		HashSet_1_t4A2F2B74276D0AD3ED0F873045BD61E9504ECAE2* L_12 = V_1;
@@ -29031,7 +29840,7 @@ IL_0012:
 
 IL_003c:
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:243>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:369>
 		HashSet_1_t4A2F2B74276D0AD3ED0F873045BD61E9504ECAE2* L_13 = V_1;
 		int32_t L_14 = V_0;
 		NullCheck(L_13);
@@ -29043,17 +29852,17 @@ IL_003c:
 		}
 	}
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:245>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:371>
 		CustomAmbientAudio_ResolveFading_mD2669DF62B6F097623497A41A6BD36A7FF5FDC32(__this, NULL);
 	}
 
 IL_004b:
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:247>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:373>
 		return;
 	}
 }
-// Method Definition Index: 18003
+// Method Definition Index: 18006
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomAmbientAudio_UnregisterZoneContact_m4B83776A378FE90E51CA37C3E0073D9DC0ED278B (CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A* __this, Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76* ___0_playerCollider, Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* ___1_zone, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -29068,7 +29877,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomAmbientAudio_UnregisterZoneContact
 	}
 	HashSet_1_t4A2F2B74276D0AD3ED0F873045BD61E9504ECAE2* V_0 = NULL;
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:251>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:377>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:378>
 		Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76* L_0 = ___0_playerCollider;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -29102,13 +29912,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomAmbientAudio_UnregisterZoneContact
 
 IL_0022:
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:253>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:380>
 		return;
 	}
 
 IL_0023:
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:256>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:383>
 		HashSet_1_t4A2F2B74276D0AD3ED0F873045BD61E9504ECAE2* L_7 = V_0;
 		Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* L_8 = ___1_zone;
 		NullCheck(L_8);
@@ -29123,7 +29933,7 @@ IL_0023:
 		}
 	}
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:258>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:385>
 		HashSet_1_t4A2F2B74276D0AD3ED0F873045BD61E9504ECAE2* L_11 = V_0;
 		NullCheck(L_11);
 		int32_t L_12;
@@ -29134,7 +29944,7 @@ IL_0023:
 		}
 	}
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:260>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:387>
 		Dictionary_2_tA2B6835E605C3F234925E10C9167AC580246DF94* L_13 = __this->___playerZoneContacts;
 		Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76* L_14 = ___0_playerCollider;
 		NullCheck(L_13);
@@ -29144,17 +29954,17 @@ IL_0023:
 
 IL_0046:
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:262>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:390>
 		CustomAmbientAudio_ResolveFading_mD2669DF62B6F097623497A41A6BD36A7FF5FDC32(__this, NULL);
 	}
 
 IL_004c:
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:264>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:392>
 		return;
 	}
 }
-// Method Definition Index: 18004
+// Method Definition Index: 18007
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomAmbientAudio_RemoveZoneContacts_m967CFAFCE7DAD6201B4EBF2DB4714A44F863E59F (CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A* __this, Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* ___0_zone, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -29187,7 +29997,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomAmbientAudio_RemoveZoneContacts_m9
 	memset((&V_4), 0, sizeof(V_4));
 	int32_t V_5 = 0;
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:268>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:396>
 		Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* L_0 = ___0_zone;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -29210,23 +30020,23 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomAmbientAudio_RemoveZoneContacts_m9
 
 IL_0016:
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:270>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:398>
 		return;
 	}
 
 IL_0017:
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:273>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:401>
 		Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* L_4 = ___0_zone;
 		NullCheck(L_4);
 		int32_t L_5;
 		L_5 = Object_GetInstanceID_m554FF4073C9465F3835574CC084E68AAEEC6CC6A(L_4, NULL);
 		V_0 = L_5;
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:274>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:402>
 		V_1 = (List_1_t58F89DEDCD7DABB0CFB009AAD9C0CFE061592252*)NULL;
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:275>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:403>
 		V_2 = (bool)0;
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:276>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:405>
 		Dictionary_2_tA2B6835E605C3F234925E10C9167AC580246DF94* L_6 = __this->___playerZoneContacts;
 		NullCheck(L_6);
 		Enumerator_t8A889D3315C559583835E4E3ADCCB5CC7692F16C L_7;
@@ -29251,11 +30061,11 @@ FINALLY_0079:
 
 IL_0030_1:
 			{
-				//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:276>
+				//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:405>
 				KeyValuePair_2_t2E6DC209ADFCFABCAB8D29C429C7549E64811CFA L_8;
 				L_8 = Enumerator_get_Current_m6D0E4D36252F4B7CD7C30EC0835069CDB9C1C3E5_inline((&V_3), Enumerator_get_Current_m6D0E4D36252F4B7CD7C30EC0835069CDB9C1C3E5_RuntimeMethod_var);
 				V_4 = L_8;
-				//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:278>
+				//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:407>
 				HashSet_1_t4A2F2B74276D0AD3ED0F873045BD61E9504ECAE2* L_9;
 				L_9 = KeyValuePair_2_get_Value_mB4A38127939EFE3DDA44B685F71AC828A06811E3_inline((&V_4), KeyValuePair_2_get_Value_mB4A38127939EFE3DDA44B685F71AC828A06811E3_RuntimeMethod_var);
 				int32_t L_10 = V_0;
@@ -29268,9 +30078,9 @@ IL_0030_1:
 				}
 			}
 			{
-				//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:280>
+				//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:409>
 				V_2 = (bool)1;
-				//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:281>
+				//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:410>
 				HashSet_1_t4A2F2B74276D0AD3ED0F873045BD61E9504ECAE2* L_12;
 				L_12 = KeyValuePair_2_get_Value_mB4A38127939EFE3DDA44B685F71AC828A06811E3_inline((&V_4), KeyValuePair_2_get_Value_mB4A38127939EFE3DDA44B685F71AC828A06811E3_RuntimeMethod_var);
 				NullCheck(L_12);
@@ -29282,7 +30092,7 @@ IL_0030_1:
 				}
 			}
 			{
-				//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:283>
+				//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:412>
 				List_1_t58F89DEDCD7DABB0CFB009AAD9C0CFE061592252* L_14 = V_1;
 				if (L_14)
 				{
@@ -29290,7 +30100,7 @@ IL_0030_1:
 				}
 			}
 			{
-				//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:283>
+				//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:414>
 				List_1_t58F89DEDCD7DABB0CFB009AAD9C0CFE061592252* L_15 = (List_1_t58F89DEDCD7DABB0CFB009AAD9C0CFE061592252*)il2cpp_codegen_object_new(List_1_t58F89DEDCD7DABB0CFB009AAD9C0CFE061592252_il2cpp_TypeInfo_var);
 				List_1__ctor_m0CDD6F02F45026B4267E7117C5DDC188F87EE7BE(L_15, List_1__ctor_m0CDD6F02F45026B4267E7117C5DDC188F87EE7BE_RuntimeMethod_var);
 				V_1 = L_15;
@@ -29298,7 +30108,7 @@ IL_0030_1:
 
 IL_0061_1:
 			{
-				//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:284>
+				//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:416>
 				List_1_t58F89DEDCD7DABB0CFB009AAD9C0CFE061592252* L_16 = V_1;
 				Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76* L_17;
 				L_17 = KeyValuePair_2_get_Key_m1DEF2E3E9BCF41E98F5EBB8895DD55A7958A668D_inline((&V_4), KeyValuePair_2_get_Key_m1DEF2E3E9BCF41E98F5EBB8895DD55A7958A668D_RuntimeMethod_var);
@@ -29308,7 +30118,7 @@ IL_0061_1:
 
 IL_006e_1:
 			{
-				//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:276>
+				//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:405>
 				bool L_18;
 				L_18 = Enumerator_MoveNext_mE8463932950A97F5128B20F2FA547459620E2F9C((&V_3), Enumerator_MoveNext_mE8463932950A97F5128B20F2FA547459620E2F9C_RuntimeMethod_var);
 				if (L_18)
@@ -29328,7 +30138,7 @@ IL_006e_1:
 
 IL_0087:
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:289>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:421>
 		List_1_t58F89DEDCD7DABB0CFB009AAD9C0CFE061592252* L_19 = V_1;
 		if (!L_19)
 		{
@@ -29336,14 +30146,14 @@ IL_0087:
 		}
 	}
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:291>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:423>
 		V_5 = 0;
 		goto IL_00a9;
 	}
 
 IL_008f:
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:293>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:425>
 		Dictionary_2_tA2B6835E605C3F234925E10C9167AC580246DF94* L_20 = __this->___playerZoneContacts;
 		List_1_t58F89DEDCD7DABB0CFB009AAD9C0CFE061592252* L_21 = V_1;
 		int32_t L_22 = V_5;
@@ -29353,14 +30163,14 @@ IL_008f:
 		NullCheck(L_20);
 		bool L_24;
 		L_24 = Dictionary_2_Remove_mD3F6015390E5036D22A6DB4A4D57C8ADF2C7A2A1(L_20, L_23, Dictionary_2_Remove_mD3F6015390E5036D22A6DB4A4D57C8ADF2C7A2A1_RuntimeMethod_var);
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:291>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:423>
 		int32_t L_25 = V_5;
 		V_5 = ((int32_t)il2cpp_codegen_add(L_25, 1));
 	}
 
 IL_00a9:
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:291>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:423>
 		int32_t L_26 = V_5;
 		List_1_t58F89DEDCD7DABB0CFB009AAD9C0CFE061592252* L_27 = V_1;
 		NullCheck(L_27);
@@ -29374,7 +30184,7 @@ IL_00a9:
 
 IL_00b3:
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:297>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:429>
 		bool L_29 = V_2;
 		if (!L_29)
 		{
@@ -29382,34 +30192,34 @@ IL_00b3:
 		}
 	}
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:299>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:431>
 		CustomAmbientAudio_ResolveFading_mD2669DF62B6F097623497A41A6BD36A7FF5FDC32(__this, NULL);
 	}
 
 IL_00bc:
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:301>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:433>
 		return;
 	}
 }
-// Method Definition Index: 18005
+// Method Definition Index: 18008
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomAmbientAudio_OnEnterZone_m06512ED2208B8B2D6A5D13FC434E6DB1512F613A (CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:305>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:437>
 		int32_t L_0 = __this->___manualZoneCount;
 		__this->___manualZoneCount = ((int32_t)il2cpp_codegen_add(L_0, 1));
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:306>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:438>
 		CustomAmbientAudio_ResolveFading_mD2669DF62B6F097623497A41A6BD36A7FF5FDC32(__this, NULL);
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:307>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:439>
 		return;
 	}
 }
-// Method Definition Index: 18006
+// Method Definition Index: 18009
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomAmbientAudio_OnExitZone_m77C40F36F56ADEBA8B97F64A1509992C404E6059 (CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:311>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:443>
 		int32_t L_0 = __this->___manualZoneCount;
 		if ((((int32_t)L_0) <= ((int32_t)0)))
 		{
@@ -29417,24 +30227,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomAmbientAudio_OnExitZone_m77C40F36F
 		}
 	}
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:313>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:445>
 		int32_t L_1 = __this->___manualZoneCount;
 		__this->___manualZoneCount = ((int32_t)il2cpp_codegen_subtract(L_1, 1));
 	}
 
 IL_0017:
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:315>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:447>
 		CustomAmbientAudio_ResolveFading_mD2669DF62B6F097623497A41A6BD36A7FF5FDC32(__this, NULL);
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:316>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:448>
 		return;
 	}
 }
-// Method Definition Index: 18007
+// Method Definition Index: 18010
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomAmbientAudio_ResolveFading_mD2669DF62B6F097623497A41A6BD36A7FF5FDC32 (CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:320>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:452>
 		bool L_0;
 		L_0 = CustomAmbientAudio_get_HasActiveZone_m721BADB5C7ED1915F7C77625CFE2EF4070EF6E2E(__this, NULL);
 		if (!L_0)
@@ -29443,7 +30253,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomAmbientAudio_ResolveFading_mD2669D
 		}
 	}
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:322>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:454>
 		int32_t L_1;
 		L_1 = CustomAmbientAudio_get_state_mB957EB13CC3EB3C350F57643C931DDC81AA01720_inline(__this, NULL);
 		if (!L_1)
@@ -29462,14 +30272,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomAmbientAudio_ResolveFading_mD2669D
 
 IL_0019:
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:324>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:456>
 		CustomAmbientAudio_StartAmbient_m5C3865FE5AAB6FF57A1217BBEBA495E06889B7A5(__this, NULL);
 		return;
 	}
 
 IL_0020:
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:327>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:459>
 		int32_t L_3;
 		L_3 = CustomAmbientAudio_get_state_mB957EB13CC3EB3C350F57643C931DDC81AA01720_inline(__this, NULL);
 		if ((((int32_t)L_3) == ((int32_t)1)))
@@ -29488,17 +30298,17 @@ IL_0020:
 
 IL_0032:
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:329>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:461>
 		CustomAmbientAudio_FadeOut_m7ECC2FB105A47A95E8DB2685AA8AA5E838786F34(__this, NULL);
 	}
 
 IL_0038:
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:331>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:463>
 		return;
 	}
 }
-// Method Definition Index: 18008
+// Method Definition Index: 18011
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomAmbientAudio_RefreshAllPlayerZones_m661396F4F1020CD34B59E8617EF58189B9A73F03 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -29516,12 +30326,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomAmbientAudio_RefreshAllPlayerZones
 	CustomAmbientAudioU5BU5D_tDFD9BC41CE1CFC988F374318FA198BD1300B2C2F* V_2 = NULL;
 	int32_t V_3 = 0;
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:335>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:467>
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		Jugador_t8B9871104F05B4960D04B87849EAF14F0EFC5029* L_0;
 		L_0 = Object_FindObjectOfType_TisJugador_t8B9871104F05B4960D04B87849EAF14F0EFC5029_mA01F287D7A3E5AAE81E026A93E813A49A3B8C733(Object_FindObjectOfType_TisJugador_t8B9871104F05B4960D04B87849EAF14F0EFC5029_mA01F287D7A3E5AAE81E026A93E813A49A3B8C733_RuntimeMethod_var);
 		V_0 = L_0;
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:336>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:468>
 		Jugador_t8B9871104F05B4960D04B87849EAF14F0EFC5029* L_1 = V_0;
 		bool L_2;
 		L_2 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_1, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
@@ -29531,34 +30341,34 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomAmbientAudio_RefreshAllPlayerZones
 		}
 	}
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:338>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:470>
 		return;
 	}
 
 IL_0010:
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:341>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:473>
 		il2cpp_codegen_runtime_class_init_inline(Physics_t1244C2983AEAFA149425AFFC3DF53BC91C18ED56_il2cpp_TypeInfo_var);
 		Physics_SyncTransforms_mB88B6B27C24234D18846F614F9AE674976A5F1CA(NULL);
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:342>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:474>
 		Jugador_t8B9871104F05B4960D04B87849EAF14F0EFC5029* L_3 = V_0;
 		NullCheck(L_3);
 		ColliderU5BU5D_t94A9D70F63D095AFF2A9B4613012A5F7F3141787* L_4;
 		L_4 = Component_GetComponentsInChildren_TisCollider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76_m6FCDC69D916F8EB31E6219C8FB86B8BD98D146B3(L_3, (bool)1, Component_GetComponentsInChildren_TisCollider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76_m6FCDC69D916F8EB31E6219C8FB86B8BD98D146B3_RuntimeMethod_var);
 		V_1 = L_4;
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:343>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:475>
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		CustomAmbientAudioU5BU5D_tDFD9BC41CE1CFC988F374318FA198BD1300B2C2F* L_5;
 		L_5 = Object_FindObjectsOfType_TisCustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A_m82ABBB38C5AECA2AB2B0D7BDD1B23CB42B51F7C0(Object_FindObjectsOfType_TisCustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A_m82ABBB38C5AECA2AB2B0D7BDD1B23CB42B51F7C0_RuntimeMethod_var);
 		V_2 = L_5;
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:344>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:477>
 		V_3 = 0;
 		goto IL_0040;
 	}
 
 IL_0027:
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:346>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:479>
 		CustomAmbientAudioU5BU5D_tDFD9BC41CE1CFC988F374318FA198BD1300B2C2F* L_6 = V_2;
 		int32_t L_7 = V_3;
 		NullCheck(L_6);
@@ -29573,7 +30383,7 @@ IL_0027:
 		}
 	}
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:348>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:481>
 		CustomAmbientAudioU5BU5D_tDFD9BC41CE1CFC988F374318FA198BD1300B2C2F* L_11 = V_2;
 		int32_t L_12 = V_3;
 		NullCheck(L_11);
@@ -29587,14 +30397,14 @@ IL_0027:
 
 IL_003c:
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:344>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:477>
 		int32_t L_17 = V_3;
 		V_3 = ((int32_t)il2cpp_codegen_add(L_17, 1));
 	}
 
 IL_0040:
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:344>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:477>
 		int32_t L_18 = V_3;
 		CustomAmbientAudioU5BU5D_tDFD9BC41CE1CFC988F374318FA198BD1300B2C2F* L_19 = V_2;
 		NullCheck(L_19);
@@ -29604,11 +30414,11 @@ IL_0040:
 		}
 	}
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:351>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:484>
 		return;
 	}
 }
-// Method Definition Index: 18009
+// Method Definition Index: 18012
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomAmbientAudio_RebuildPlayerZoneContacts_m3166D7671C240473A343D9DC6A4F35E8FFC71715 (CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A* __this, Jugador_t8B9871104F05B4960D04B87849EAF14F0EFC5029* ___0_player, ColliderU5BU5D_t94A9D70F63D095AFF2A9B4613012A5F7F3141787* ___1_playerColliders, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -29627,22 +30437,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomAmbientAudio_RebuildPlayerZoneCont
 	int32_t V_3 = 0;
 	BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* V_4 = NULL;
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:355>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:488>
 		Dictionary_2_tA2B6835E605C3F234925E10C9167AC580246DF94* L_0 = __this->___playerZoneContacts;
 		NullCheck(L_0);
 		Dictionary_2_Clear_m35066C4676EDBA2646B2D6FE659D2E1905E14B9C(L_0, Dictionary_2_Clear_m35066C4676EDBA2646B2D6FE659D2E1905E14B9C_RuntimeMethod_var);
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:357>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:490>
 		BoxColliderU5BU5D_t480DB1FE94F3AF43170D4B8704490BF6CB1F9370* L_1;
 		L_1 = Component_GetComponents_TisBoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23_m2611ACE5D41009D47209D1E7C586702922A8A526(__this, Component_GetComponents_TisBoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23_m2611ACE5D41009D47209D1E7C586702922A8A526_RuntimeMethod_var);
 		V_0 = L_1;
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:358>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:491>
 		V_2 = 0;
 		goto IL_0026;
 	}
 
 IL_0016:
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:360>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:493>
 		BoxColliderU5BU5D_t480DB1FE94F3AF43170D4B8704490BF6CB1F9370* L_2 = V_0;
 		int32_t L_3 = V_2;
 		NullCheck(L_2);
@@ -29651,14 +30461,14 @@ IL_0016:
 		Jugador_t8B9871104F05B4960D04B87849EAF14F0EFC5029* L_6 = ___0_player;
 		ColliderU5BU5D_t94A9D70F63D095AFF2A9B4613012A5F7F3141787* L_7 = ___1_playerColliders;
 		CustomAmbientAudio_AddOverlappingPlayerColliders_mE4B3EEFB8BE25D3C568CFBBB792C8BD82EAACFB8(__this, L_5, __this, L_6, L_7, NULL);
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:358>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:491>
 		int32_t L_8 = V_2;
 		V_2 = ((int32_t)il2cpp_codegen_add(L_8, 1));
 	}
 
 IL_0026:
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:358>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:491>
 		int32_t L_9 = V_2;
 		BoxColliderU5BU5D_t480DB1FE94F3AF43170D4B8704490BF6CB1F9370* L_10 = V_0;
 		NullCheck(L_10);
@@ -29668,21 +30478,22 @@ IL_0026:
 		}
 	}
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:363>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:496>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:497>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_11;
 		L_11 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
 		NullCheck(L_11);
 		CustomAmbientAudioZoneU5BU5D_tCC851B7B369BA049380315C2AD0991E628A11C04* L_12;
 		L_12 = Component_GetComponentsInChildren_TisCustomAmbientAudioZone_t4DA02DA3D8C22C62000A961C05DF4977D843A8AB_m2CE14BFE3A4B380F0E3B520E9A8D8D2FDBC1426C(L_11, (bool)1, Component_GetComponentsInChildren_TisCustomAmbientAudioZone_t4DA02DA3D8C22C62000A961C05DF4977D843A8AB_m2CE14BFE3A4B380F0E3B520E9A8D8D2FDBC1426C_RuntimeMethod_var);
 		V_1 = L_12;
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:364>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:499>
 		V_3 = 0;
 		goto IL_0072;
 	}
 
 IL_003d:
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:366>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:501>
 		CustomAmbientAudioZoneU5BU5D_tCC851B7B369BA049380315C2AD0991E628A11C04* L_13 = V_1;
 		int32_t L_14 = V_3;
 		NullCheck(L_13);
@@ -29714,7 +30525,7 @@ IL_003d:
 		}
 	}
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:371>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:506>
 		CustomAmbientAudioZoneU5BU5D_tCC851B7B369BA049380315C2AD0991E628A11C04* L_24 = V_1;
 		int32_t L_25 = V_3;
 		NullCheck(L_24);
@@ -29724,7 +30535,7 @@ IL_003d:
 		BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* L_28;
 		L_28 = Component_GetComponent_TisBoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23_m59698092F1230C6FB7F40D0F58F643A931A732D7(L_27, Component_GetComponent_TisBoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23_m59698092F1230C6FB7F40D0F58F643A931A732D7_RuntimeMethod_var);
 		V_4 = L_28;
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:372>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:507>
 		BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* L_29 = V_4;
 		CustomAmbientAudioZoneU5BU5D_tCC851B7B369BA049380315C2AD0991E628A11C04* L_30 = V_1;
 		int32_t L_31 = V_3;
@@ -29738,14 +30549,14 @@ IL_003d:
 
 IL_006e:
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:364>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:499>
 		int32_t L_36 = V_3;
 		V_3 = ((int32_t)il2cpp_codegen_add(L_36, 1));
 	}
 
 IL_0072:
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:364>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:499>
 		int32_t L_37 = V_3;
 		CustomAmbientAudioZoneU5BU5D_tCC851B7B369BA049380315C2AD0991E628A11C04* L_38 = V_1;
 		NullCheck(L_38);
@@ -29755,13 +30566,13 @@ IL_0072:
 		}
 	}
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:375>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:510>
 		CustomAmbientAudio_ResolveFading_mD2669DF62B6F097623497A41A6BD36A7FF5FDC32(__this, NULL);
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:376>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:511>
 		return;
 	}
 }
-// Method Definition Index: 18010
+// Method Definition Index: 18013
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomAmbientAudio_AddOverlappingPlayerColliders_mE4B3EEFB8BE25D3C568CFBBB792C8BD82EAACFB8 (CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A* __this, BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* ___0_volume, Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* ___1_zone, Jugador_t8B9871104F05B4960D04B87849EAF14F0EFC5029* ___2_player, ColliderU5BU5D_t94A9D70F63D095AFF2A9B4613012A5F7F3141787* ___3_playerColliders, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -29787,7 +30598,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomAmbientAudio_AddOverlappingPlayerC
 	memset((&V_5), 0, sizeof(V_5));
 	HashSet_1_t4A2F2B74276D0AD3ED0F873045BD61E9504ECAE2* V_6 = NULL;
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:380>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:519>
 		BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* L_0 = ___0_volume;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -29833,34 +30644,36 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomAmbientAudio_AddOverlappingPlayerC
 
 IL_0027:
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:382>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:521>
 		return;
 	}
 
 IL_0028:
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:385>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:524>
 		Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* L_9 = ___1_zone;
 		NullCheck(L_9);
 		int32_t L_10;
 		L_10 = Object_GetInstanceID_m554FF4073C9465F3835574CC084E68AAEEC6CC6A(L_9, NULL);
 		V_0 = L_10;
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:386>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:526>
 		V_1 = 0;
 		goto IL_00f2;
 	}
 
 IL_0036:
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:388>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:528>
 		ColliderU5BU5D_t94A9D70F63D095AFF2A9B4613012A5F7F3141787* L_11 = ___3_playerColliders;
 		int32_t L_12 = V_1;
 		NullCheck(L_11);
 		int32_t L_13 = L_12;
 		Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76* L_14 = (L_11)->GetAt(static_cast<il2cpp_array_size_t>(L_13));
 		V_2 = L_14;
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:389>
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:390>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:529>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:530>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:531>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:532>
 		Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76* L_15 = V_2;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_16;
@@ -29925,15 +30738,15 @@ IL_0036:
 		}
 	}
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:397>
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:398>
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:399>
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:400>
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:401>
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:402>
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:403>
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:404>
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:405>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:540>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:541>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:542>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:543>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:544>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:545>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:546>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:547>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:548>
 		BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* L_31 = ___0_volume;
 		BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* L_32 = ___0_volume;
 		NullCheck(L_32);
@@ -29973,7 +30786,7 @@ IL_0036:
 		}
 	}
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:407>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:550>
 		Dictionary_2_tA2B6835E605C3F234925E10C9167AC580246DF94* L_46 = __this->___playerZoneContacts;
 		Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76* L_47 = V_2;
 		NullCheck(L_46);
@@ -29985,11 +30798,11 @@ IL_0036:
 		}
 	}
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:409>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:552>
 		HashSet_1_t4A2F2B74276D0AD3ED0F873045BD61E9504ECAE2* L_49 = (HashSet_1_t4A2F2B74276D0AD3ED0F873045BD61E9504ECAE2*)il2cpp_codegen_object_new(HashSet_1_t4A2F2B74276D0AD3ED0F873045BD61E9504ECAE2_il2cpp_TypeInfo_var);
 		HashSet_1__ctor_m90EA29D74B137C5317CDC485AA1D799F0B6726FF(L_49, HashSet_1__ctor_m90EA29D74B137C5317CDC485AA1D799F0B6726FF_RuntimeMethod_var);
 		V_6 = L_49;
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:410>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:553>
 		Dictionary_2_tA2B6835E605C3F234925E10C9167AC580246DF94* L_50 = __this->___playerZoneContacts;
 		Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76* L_51 = V_2;
 		HashSet_1_t4A2F2B74276D0AD3ED0F873045BD61E9504ECAE2* L_52 = V_6;
@@ -29999,7 +30812,7 @@ IL_0036:
 
 IL_00e5:
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:412>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:556>
 		HashSet_1_t4A2F2B74276D0AD3ED0F873045BD61E9504ECAE2* L_53 = V_6;
 		int32_t L_54 = V_0;
 		NullCheck(L_53);
@@ -30009,14 +30822,14 @@ IL_00e5:
 
 IL_00ee:
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:386>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:526>
 		int32_t L_56 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_56, 1));
 	}
 
 IL_00f2:
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:386>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:526>
 		int32_t L_57 = V_1;
 		ColliderU5BU5D_t94A9D70F63D095AFF2A9B4613012A5F7F3141787* L_58 = ___3_playerColliders;
 		NullCheck(L_58);
@@ -30026,11 +30839,11 @@ IL_00f2:
 		}
 	}
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:415>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:559>
 		return;
 	}
 }
-// Method Definition Index: 18011
+// Method Definition Index: 18014
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomAmbientAudio__ctor_m2D0A929F2D6E20FC0058282836D366E871FBA61F (CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -30041,7 +30854,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomAmbientAudio__ctor_m2D0A929F2D6E20
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:21>
+		__this->___fadeInTime = (1.0f);
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:22>
+		__this->___fadeOutTime = (1.0f);
 		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:28>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:29>
 		Dictionary_2_tA2B6835E605C3F234925E10C9167AC580246DF94* L_0 = (Dictionary_2_tA2B6835E605C3F234925E10C9167AC580246DF94*)il2cpp_codegen_object_new(Dictionary_2_tA2B6835E605C3F234925E10C9167AC580246DF94_il2cpp_TypeInfo_var);
 		Dictionary_2__ctor_m359B7BECAA57650A2D845570718851AF19DC6248(L_0, Dictionary_2__ctor_m359B7BECAA57650A2D845570718851AF19DC6248_RuntimeMethod_var);
 		__this->___playerZoneContacts = L_0;
@@ -30062,7 +30880,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool NightmareGameManager_get_Nig
 		return L_0;
 	}
 }
-// Method Definition Index: 24999
+// Method Definition Index: 25002
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* __this, float ___0_r, float ___1_g, float ___2_b, float ___3_a, const RuntimeMethod* method) 
 {
 	{
@@ -30087,7 +30905,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void NightmareGameManager_set_Nig
 		return;
 	}
 }
-// Method Definition Index: 25110
+// Method Definition Index: 25113
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -30110,7 +30928,7 @@ IL_0009:
 		return L_1;
 	}
 }
-// Method Definition Index: 25118
+// Method Definition Index: 25121
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -30141,7 +30959,7 @@ IL_0030:
 		return L_13;
 	}
 }
-// Method Definition Index: 25098
+// Method Definition Index: 25101
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector3_Normalize_mC749B887A4C74BA0A2E13E6377F17CCAEB0AADA8_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -30180,7 +30998,7 @@ IL_0038:
 		return;
 	}
 }
-// Method Definition Index: 25018
+// Method Definition Index: 25021
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_get_white_m068F5AF879B0FCA584E3693F762EA41BB65532C6_inline (const RuntimeMethod* method) 
 {
 	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F V_0;
@@ -30199,7 +31017,7 @@ IL_001d:
 		return L_1;
 	}
 }
-// Method Definition Index: 19368
+// Method Definition Index: 19371
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void VariablesGlobales_set_removeAdsBought_mB935E518BFAC23E9DFAC0AADB850DC9771FFEEBD_inline (bool ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -30217,7 +31035,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void VariablesGlobales_set_remove
 		return;
 	}
 }
-// Method Definition Index: 19367
+// Method Definition Index: 19370
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool VariablesGlobales_get_removeAdsBought_m7EFF9CE35B2D290F92D1428148251EAE55EBB85B_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -30233,7 +31051,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool VariablesGlobales_get_remove
 		return L_0;
 	}
 }
-// Method Definition Index: 38929
+// Method Definition Index: 38932
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ProductMetadata_t8C8138607558F5A57C08B6257B38FC2C77B32164* Product_get_metadata_mBACF5289A29D76CEB98A1CABD406840B8E4DF5C6_inline (Product_t8CB4C6F2541BB4560097D6E07ABCB3AD3BB6082E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -30241,7 +31059,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ProductMetadata_t8C8138607558F5A5
 		return L_0;
 	}
 }
-// Method Definition Index: 38974
+// Method Definition Index: 38977
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Decimal_tDA6C877282B2D789CF97C0949661CC11D643969F ProductMetadata_get_localizedPrice_m265DB58694A71F4608AE2A376B40037D75CB69B9_inline (ProductMetadata_t8C8138607558F5A57C08B6257B38FC2C77B32164* __this, const RuntimeMethod* method) 
 {
 	{
@@ -30249,7 +31067,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Decimal_tDA6C877282B2D789CF97C094
 		return L_0;
 	}
 }
-// Method Definition Index: 18381
+// Method Definition Index: 18385
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* IronSourceBannerSize_get_Description_mF8C8EA3AA5791A341E4AE11699DFC702DC110FD2_inline (IronSourceBannerSize_t189547FEFC226340B8A88DA8D54033055707BB71* __this, const RuntimeMethod* method) 
 {
 	{
@@ -30258,7 +31076,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* IronSourceBannerSize_ge
 		return L_0;
 	}
 }
-// Method Definition Index: 18382
+// Method Definition Index: 18386
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t IronSourceBannerSize_get_Width_mCE75041D93CB0F822A6DF0CCFFD044C1640CF70A_inline (IronSourceBannerSize_t189547FEFC226340B8A88DA8D54033055707BB71* __this, const RuntimeMethod* method) 
 {
 	{
@@ -30267,7 +31085,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t IronSourceBannerSize_get_
 		return L_0;
 	}
 }
-// Method Definition Index: 18383
+// Method Definition Index: 18387
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t IronSourceBannerSize_get_Height_m3342A6235EB2B68B0F6DE323D2FCEF8D59ACCBEF_inline (IronSourceBannerSize_t189547FEFC226340B8A88DA8D54033055707BB71* __this, const RuntimeMethod* method) 
 {
 	{
@@ -30276,7 +31094,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t IronSourceBannerSize_get_
 		return L_0;
 	}
 }
-// Method Definition Index: 19893
+// Method Definition Index: 19896
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* AstarData_get_graphTypes_m5A0DC4708DB296FF21DC7A6B7DE76C1F4A75A45E_inline (AstarData_tFBF8A276620B7B62850136E8E0A87020ABBCC387* __this, const RuntimeMethod* method) 
 {
 	{
@@ -30285,7 +31103,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR TypeU5BU5D_t97234E1129B564EB38B8D
 		return L_0;
 	}
 }
-// Method Definition Index: 20281
+// Method Definition Index: 20284
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool GraphUpdateProcessor_get_IsAnyGraphUpdateInProgress_mF528A004B860D5B004A47A959683CE9E86D3CB76_inline (GraphUpdateProcessor_tFEF4D977A0DC6162A9665550730A842A763010B8* __this, const RuntimeMethod* method) 
 {
 	{
@@ -30294,7 +31112,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool GraphUpdateProcessor_get_IsA
 		return L_0;
 	}
 }
-// Method Definition Index: 21730
+// Method Definition Index: 21733
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool WorkItemProcessor_get_workItemsInProgress_m12EB6D857C3A059D622B73291D18CC598D6EE0D2_inline (WorkItemProcessor_tB1ABFB58F5CA3BD928F7B6947A09B2AE284824EA* __this, const RuntimeMethod* method) 
 {
 	{
@@ -30303,7 +31121,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool WorkItemProcessor_get_workIt
 		return L_0;
 	}
 }
-// Method Definition Index: 21728
+// Method Definition Index: 21731
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool WorkItemProcessor_get_workItemsInProgressRightNow_mCC1F8CD4346F4AEA0E95727846A2DEF659063CFF_inline (WorkItemProcessor_tB1ABFB58F5CA3BD928F7B6947A09B2AE284824EA* __this, const RuntimeMethod* method) 
 {
 	{
@@ -30337,7 +31155,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool AstarPath_get_isScanning_m23
 		return L_0;
 	}
 }
-// Method Definition Index: 24247
+// Method Definition Index: 24250
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Rect__ctor_m18C3033D135097BEE424AAA68D91C706D2647F23_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, float ___0_x, float ___1_y, float ___2_width, float ___3_height, const RuntimeMethod* method) 
 {
 	{
@@ -30352,7 +31170,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Rect__ctor_m18C3033D135097BE
 		return;
 	}
 }
-// Method Definition Index: 25186
+// Method Definition Index: 25189
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Mathf_Max_m7FA442918DE37E3A00106D1F2E789D65829792B8_inline (int32_t ___0_a, int32_t ___1_b, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -30389,13 +31207,13 @@ IL_000c:
 		return L_4;
 	}
 }
-// Method Definition Index: 21009
+// Method Definition Index: 21012
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void OnScanStatus_Invoke_m95AFE804A6059A99EA3D64DF984259C6280E52D7_inline (OnScanStatus_tD73F761F6104F3E9AF1479EB13B062C17CE45D65* __this, Progress_t76E6D7A2D58509AAEC36C06AAD1B45EA6695EA47 ___0_progress, const RuntimeMethod* method) 
 {
 	typedef void (*FunctionPointerType) (RuntimeObject*, Progress_t76E6D7A2D58509AAEC36C06AAD1B45EA6695EA47, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_progress, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 21608
+// Method Definition Index: 21611
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ThreadControlQueue_get_IsTerminating_mA5D418F50AD2ABE7255CD5A4B2A9979F4D88CB95_inline (ThreadControlQueue_tF93EFB5FE491A474829C535B5C3ECB0C74EA9C7E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -30404,7 +31222,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ThreadControlQueue_get_IsTer
 		return L_0;
 	}
 }
-// Method Definition Index: 21012
+// Method Definition Index: 21015
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Path_get_PipelineState_m3A64E959EB11063DD7DBC8E7DC02D490A8004410_inline (Path_t659DC6D9A4237490236FB3CC078A182F3B75B45F* __this, const RuntimeMethod* method) 
 {
 	{
@@ -30413,7 +31231,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Path_get_PipelineState_m3
 		return L_0;
 	}
 }
-// Method Definition Index: 21017
+// Method Definition Index: 21020
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* Path_get_errorLog_mE3C538D24B082A1BB1635E365CF222A6475B1950_inline (Path_t659DC6D9A4237490236FB3CC078A182F3B75B45F* __this, const RuntimeMethod* method) 
 {
 	{
@@ -30422,7 +31240,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* Path_get_errorLog_mE3C5
 		return L_0;
 	}
 }
-// Method Definition Index: 25119
+// Method Definition Index: 25122
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -30453,7 +31271,7 @@ IL_0030:
 		return L_13;
 	}
 }
-// Method Definition Index: 25106
+// Method Definition Index: 25109
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_get_magnitude_mF0D6017E90B345F1F52D1CC564C640F1A847AF2D_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -30483,7 +31301,7 @@ IL_0034:
 		return L_7;
 	}
 }
-// Method Definition Index: 25107
+// Method Definition Index: 25110
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_get_sqrMagnitude_m43C27DEC47C4811FB30AB474FF2131A963B66FC8_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -30504,7 +31322,7 @@ IL_002d:
 		return L_6;
 	}
 }
-// Method Definition Index: 24243
+// Method Definition Index: 24246
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Ray_get_direction_m21C2D22D3BD4A683BD4DC191AB22DD05F5EC2086_inline (Ray_t2B1742D7958DC05BDC3EFC7461D3593E1430DC00* __this, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -30521,7 +31339,7 @@ IL_000a:
 		return L_1;
 	}
 }
-// Method Definition Index: 24242
+// Method Definition Index: 24245
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Ray_get_origin_m97604A8F180316A410DCD77B7D74D04522FA1BA6_inline (Ray_t2B1742D7958DC05BDC3EFC7461D3593E1430DC00* __this, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -30538,19 +31356,19 @@ IL_000a:
 		return L_1;
 	}
 }
-// Method Definition Index: 21005
+// Method Definition Index: 21008
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void OnScanDelegate_Invoke_m6865280E01E5B287A2EC1C067E067C5AA73F7AD1_inline (OnScanDelegate_t94ADD1EAAC8A35F6DD0C684A2B498503041BFB09* __this, AstarPath_tB2D8D2821E73903DC6AD5B53A5871186EAE4A440* ___0_script, const RuntimeMethod* method) 
 {
 	typedef void (*FunctionPointerType) (RuntimeObject*, AstarPath_tB2D8D2821E73903DC6AD5B53A5871186EAE4A440*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_script, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 21001
+// Method Definition Index: 21004
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void OnPathDelegate_Invoke_m344541EFEF47A8AEB053211E6800130646022B3B_inline (OnPathDelegate_t5EEEFFD9C3211567996C50AA56CA29C9D287E575* __this, Path_t659DC6D9A4237490236FB3CC078A182F3B75B45F* ___0_p, const RuntimeMethod* method) 
 {
 	typedef void (*FunctionPointerType) (RuntimeObject*, Path_t659DC6D9A4237490236FB3CC078A182F3B75B45F*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_p, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 25100
+// Method Definition Index: 25103
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_Dot_mBB86BB940AA0A32FA7D3C02AC42E5BC7095A5D52_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_lhs, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_rhs, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -30577,7 +31395,7 @@ IL_002d:
 		return L_12;
 	}
 }
-// Method Definition Index: 25122
+// Method Definition Index: 25125
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Multiply_m7F3B0FA9256CE368D7636558EFEFC4AB0E1A0F41_inline (float ___0_d, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_a, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -30605,7 +31423,7 @@ IL_0021:
 		return L_10;
 	}
 }
-// Method Definition Index: 20240
+// Method Definition Index: 20243
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t GraphNode_get_Penalty_m4E2CEC90287C095FD1D737B4AC6D239822AC129D_inline (GraphNode_tB02B0DB89329AB2F8CE12BE4E5A5FB7F8FB0EDF7* __this, const RuntimeMethod* method) 
 {
 	{
@@ -30614,7 +31432,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t GraphNode_get_Penalty_m4
 		return L_0;
 	}
 }
-// Method Definition Index: 25183
+// Method Definition Index: 25186
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Min_m747CA71A9483CDB394B13BD0AD048EE17E48FFE4_inline (float ___0_a, float ___1_b, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -30651,7 +31469,7 @@ IL_000c:
 		return L_4;
 	}
 }
-// Method Definition Index: 25185
+// Method Definition Index: 25188
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline (float ___0_a, float ___1_b, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -30688,7 +31506,7 @@ IL_000c:
 		return L_4;
 	}
 }
-// Method Definition Index: 21102
+// Method Definition Index: 21105
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t PathNode_get_G_m2A1E5E1F67C6CDE49392DF530A96A6D7C4C4F327_inline (PathNode_t5C75DDA70E106727F68E0879EFFC14678F2C2338* __this, const RuntimeMethod* method) 
 {
 	{
@@ -30697,7 +31515,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t PathNode_get_G_m2A1E5E1F
 		return L_0;
 	}
 }
-// Method Definition Index: 21104
+// Method Definition Index: 21107
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t PathNode_get_H_m23E0354663AD7C0DFA703294B075BD77A34A93D1_inline (PathNode_t5C75DDA70E106727F68E0879EFFC14678F2C2338* __this, const RuntimeMethod* method) 
 {
 	{
@@ -30717,7 +31535,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AstarPath_set_isScanning_mE5
 		return;
 	}
 }
-// Method Definition Index: 25202
+// Method Definition Index: 25205
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Lerp_m47EF2FFB7647BD0A1FDC26DC03E28B19812139B5_inline (float ___0_a, float ___1_b, float ___2_t, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -30757,13 +31575,13 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float AstarPath_get_lastScanTime_
 		return L_0;
 	}
 }
-// Method Definition Index: 20997
+// Method Definition Index: 21000
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void OnGraphDelegate_Invoke_mC511B92716D1DE7AC50E897CC7AD4AD98ED6D568_inline (OnGraphDelegate_t655BF0CE37913BFEDE8CC448015EB890146FE0A9* __this, NavGraph_tD8C45E4F11E217531948A4CB2FD3A4F3793CD30E* ___0_graph, const RuntimeMethod* method) 
 {
 	typedef void (*FunctionPointerType) (RuntimeObject*, NavGraph_tD8C45E4F11E217531948A4CB2FD3A4F3793CD30E*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_graph, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 25012
+// Method Definition Index: 25015
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_Lerp_mE79F87889843ECDC188E4CB5B5E1F1B2256E5EBE_inline (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_a, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___1_b, float ___2_t, const RuntimeMethod* method) 
 {
 	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F V_0;
@@ -30814,7 +31632,7 @@ IL_0069:
 		return L_31;
 	}
 }
-// Method Definition Index: 25089
+// Method Definition Index: 25092
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, float ___0_x, float ___1_y, float ___2_z, const RuntimeMethod* method) 
 {
 	{
@@ -30827,7 +31645,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector3__ctor_m376936E6B999E
 		return;
 	}
 }
-// Method Definition Index: 25121
+// Method Definition Index: 25124
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, float ___1_d, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -30855,7 +31673,7 @@ IL_0021:
 		return L_10;
 	}
 }
-// Method Definition Index: 25114
+// Method Definition Index: 25117
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_up_m128AF3FDC820BF59D5DE86D973E7DE3F20C3AEBA_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -30878,7 +31696,7 @@ IL_0009:
 		return L_1;
 	}
 }
-// Method Definition Index: 29572
+// Method Definition Index: 29575
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR SoundGroupVariation_tD53F3B1B9896DEF7C90FA02CC56EC7324AC27216* PlaySoundResult_get_ActingVariation_m1DE367A54B194ABD7A367AA0302E32518FC5FBC0_inline (PlaySoundResult_tC80DDE04F4A72B80791A0E79DB78708E1160BF96* __this, const RuntimeMethod* method) 
 {
 	{
@@ -30891,14 +31709,23 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR SoundGroupVariation_tD53F3B1B9896
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void CustomAmbientAudio_set_state_m7B39F8BAA5917F21C14986939BB19DBC092111A8_inline (CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:40>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:36>
 		int32_t L_0 = ___0_value;
 		__this->____state = L_0;
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:41>
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:36>
 		return;
 	}
 }
-// Method Definition Index: 29379
+// Method Definition Index: 17987
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t CustomAmbientAudio_get_state_mB957EB13CC3EB3C350F57643C931DDC81AA01720_inline (CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:35>
+		int32_t L_0 = __this->____state;
+		return L_0;
+	}
+}
+// Method Definition Index: 29382
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float MasterAudioGroup_get_OriginalVolume_m39830EA1F72061A84D3B92EC0933C0F65F6332FD_inline (MasterAudioGroup_t5B17A4AB9FB367386123107B3E9C55D1D0263F1B* __this, const RuntimeMethod* method) 
 {
 	{
@@ -30907,16 +31734,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float MasterAudioGroup_get_Origin
 		return L_0;
 	}
 }
-// Method Definition Index: 17987
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t CustomAmbientAudio_get_state_mB957EB13CC3EB3C350F57643C931DDC81AA01720_inline (CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A* __this, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:C:/Users/Safiy/Downloads/Mr Meat 1.4.1 Project/Mr Meat 1.4.1/Assets/Scripts/Assembly-CSharp/CustomAmbientAudio.cs:36>
-		int32_t L_0 = __this->____state;
-		return L_0;
-	}
-}
-// Method Definition Index: 24208
+// Method Definition Index: 24211
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Bounds_Intersects_m91D6CE48052C56F8519243104C3575738B159531_inline (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* __this, Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 ___0_bounds, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
@@ -31125,7 +31943,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ObjectU5BU5D_t8061030B0A12A55D5AD
 		return L_0;
 	}
 }
-// Method Definition Index: 37600
+// Method Definition Index: 37603
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t HashSet_1_get_Count_mB717B519B4FBD92488427A6798B491B5FA5FB185_gshared_inline (HashSet_1_t4A2F2B74276D0AD3ED0F873045BD61E9504ECAE2* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31157,7 +31975,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* KeyValuePair_2_get
 		return L_0;
 	}
 }
-// Method Definition Index: 25105
+// Method Definition Index: 25108
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_Magnitude_m21652D951393A3D7CE92CE40049A0E7F76544D1B_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_vector, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -31193,7 +32011,7 @@ IL_0034:
 		return L_13;
 	}
 }
-// Method Definition Index: 25123
+// Method Definition Index: 25126
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Division_mCC6BB24E372AB96B8380D1678446EF6A8BAE13BB_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, float ___1_d, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -31229,7 +32047,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t BitConverter_SingleToInt3
 		return L_0;
 	}
 }
-// Method Definition Index: 25201
+// Method Definition Index: 25204
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline (float ___0_value, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
@@ -31277,7 +32095,7 @@ IL_002d:
 		return L_5;
 	}
 }
-// Method Definition Index: 24199
+// Method Definition Index: 24202
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Bounds_get_min_m465AC9BBE1DE5D8E8AD95AC19B9899068FEEBB13_inline (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* __this, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -31299,7 +32117,7 @@ IL_0015:
 		return L_3;
 	}
 }
-// Method Definition Index: 24200
+// Method Definition Index: 24203
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Bounds_get_max_m6446F2AB97C1E57CA89467B9DE52D4EB61F1CB09_inline (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* __this, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -31321,7 +32139,7 @@ IL_0015:
 		return L_3;
 	}
 }
-// Method Definition Index: 24193
+// Method Definition Index: 24196
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Bounds_get_center_m5B05F81CB835EB6DD8628FDA24B638F477984DC3_inline (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* __this, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -31338,7 +32156,7 @@ IL_000a:
 		return L_1;
 	}
 }
-// Method Definition Index: 24197
+// Method Definition Index: 24200
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Bounds_get_extents_mFE6DC407FCE2341BE2C750CB554055D211281D25_inline (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* __this, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;

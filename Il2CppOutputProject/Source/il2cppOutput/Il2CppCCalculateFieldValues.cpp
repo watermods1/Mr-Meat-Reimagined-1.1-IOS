@@ -18431,6 +18431,7 @@ struct CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A  : public Mo
 	int32_t ____state;
 	float ___fadeInTime;
 	float ___fadeOutTime;
+	float ___playbackRetryTimer;
 	int32_t ___manualZoneCount;
 	Dictionary_2_tA2B6835E605C3F234925E10C9167AC580246DF94* ___playerZoneContacts;
 	PlaySoundResult_tC80DDE04F4A72B80791A0E79DB78708E1160BF96* ___currentSound;
@@ -29603,9 +29604,9 @@ IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable2579[3] =
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable2580[5] = 
 {
 	static_cast<int32_t>(sizeof(RuntimeObject)),0,0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable2581[7] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable2581[9] = 
 {
-	static_cast<int32_t>(offsetof(CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A, ___ambient_sound_name)),static_cast<int32_t>(offsetof(CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A, ____state)),static_cast<int32_t>(offsetof(CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A, ___fadeInTime)),static_cast<int32_t>(offsetof(CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A, ___fadeOutTime)),static_cast<int32_t>(offsetof(CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A, ___manualZoneCount)),static_cast<int32_t>(offsetof(CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A, ___playerZoneContacts)),static_cast<int32_t>(offsetof(CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A, ___currentSound)),};
+	static_cast<int32_t>(offsetof(CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A, ___ambient_sound_name)),static_cast<int32_t>(offsetof(CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A, ____state)),static_cast<int32_t>(offsetof(CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A, ___fadeInTime)),static_cast<int32_t>(offsetof(CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A, ___fadeOutTime)),0,static_cast<int32_t>(offsetof(CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A, ___playbackRetryTimer)),static_cast<int32_t>(offsetof(CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A, ___manualZoneCount)),static_cast<int32_t>(offsetof(CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A, ___playerZoneContacts)),static_cast<int32_t>(offsetof(CustomAmbientAudio_tA0FCD838FBBF01F17C305677240D9DD67DCA903A, ___currentSound)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable2582[1] = 
 {
 	static_cast<int32_t>(offsetof(CustomAmbientAudioZone_t4DA02DA3D8C22C62000A961C05DF4977D843A8AB, ___main)),};
